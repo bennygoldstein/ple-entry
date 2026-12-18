@@ -461,6 +461,7 @@ async def configure(
 PASSES = [p for p in os.environ.get("AGY_PASSES", "").split(",") if p]
 PASS_DOLLARS = float(os.environ.get("AGY_PASS_DOLLARS", "3.2"))  # no new pass once the job has cost this much
 PASS_MIN_SEC = 600
+CLERK_MIN_SEC = 1800  # no clerk pass when the whole task has less than 30 minutes
 PRICE = {"gemini-4-neon": (3, 15, .15)}  # $ per million tokens: new input, output, cached input
 
 FIX = """Fix rules: breaking one must-pass rule costs far more than any saving, so make the hand-in legal first, even at higher cost. \
@@ -560,7 +561,8 @@ async def solve(session: taskbridge.Session) -> str:
       await configure(session, relay, home)
       prompt, conversation = session.instruction, None
       todo, main = [], None
-      if "clerk" in PASSES:
+      left0 = session.time_left()
+      if "clerk" in PASSES and (left0 is None or left0 > CLERK_MIN_SEC):  # short tasks go straight to the main pass
         prompt, todo = CLERK + session.instruction, ["main", "reconcile"]
       for n in range(MAX_RUNS):
         stream, pidfile = home / f"stream{n}.jsonl", home / f"agy{n}.pid"
@@ -614,7 +616,7 @@ async def solve(session: taskbridge.Session) -> str:
             and (conversation or todo[0] == "main")
             and n + 1 < MAX_RUNS
             and (todo[0] == "main" or runs[-1]["status"] != "ERROR" or runs[-1]["answered"])
-            and (left is None or left > PASS_MIN_SEC)
+            and (todo[0] == "main" or left is None or left > PASS_MIN_SEC)
             and (todo[0] == "main" or dollars(runs) < PASS_DOLLARS)
         ):
           step = todo.pop(0)
