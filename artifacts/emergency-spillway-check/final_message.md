@@ -1,0 +1,8 @@
+The engineering memorandum has been generated and saved to [/filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx](file:///filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx).
+
+### Key Dispositions & Findings
+1. **Sheet C-9 Readiness for G-4:** **NO.** While the physical weir geometry holds up, graphic dimension strings for freeboard, weir sizing calculations, and apron construction callouts must be added.
+2. **Master Study Amendment:** **NO.** Phase 3 tributary area (40.00 acres), imperviousness (42.00%), detention allocation (6.40 acre-feet), and regional outfall cap ($Q_{100} \le 78.00\text{ cfs}$) remain identical to accepted MDS Revision 1.
+3. **Hydraulic Sizing:** $L = 20.00\text{ ft}$ broad-crested weir capacity is $36.16\text{ cfs}$ at $H = 0.70\text{ ft}$ (top-of-berm elevation 2,859.20 ft), safely passing $Q_{100\text{, out}} = 27.90\text{ cfs}$ at $H = 0.59\text{ ft}$ with $0.11\text{ ft}$ residual freeboard. Total freeboard is $1.29\text{ ft}$ above 100-yr WSEL (2,857.91 ft), exceeding the $1.00\text{ ft}$ CCRFCD minimum.
+4. **Sheet C-9 Reconciliations:** Note 5 is revised from $0.60\text{ ft}$ to $0.59\text{ ft}$ above 100-yr WSEL; Note 1 incorporates the required Basin Summary Block citing the 02/28/2022 CCRFCD acceptance; apron calls out $D_{50} = 12.00\text{ in}$ grouted rip-rap with an 18-inch terminal cutoff trench per CCUSD SD-402.
+5. **Overflow Path:** Discharges over the east berm apron into Common-Area Parcel "E" swale, conveying south within a dedicated drainage easement to the Windmill Lane public gutter line.

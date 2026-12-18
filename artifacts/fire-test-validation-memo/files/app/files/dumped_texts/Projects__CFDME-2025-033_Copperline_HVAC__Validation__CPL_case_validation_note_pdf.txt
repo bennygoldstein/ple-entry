@@ -1,0 +1,110 @@
+--- PAGE 1 ---
+THE CFD ME | Tucson, Arizona | Project: CFDME-2025-033 Copperline Municipal HVAC | Validation Note | rev 1 |
+Issued 08/25/2025
+Prepared by: Nadia Okoro, Senior CFD Engineer Reviewed by: Marguerite Falk, PE — Technical Director &
+Reviewing Engineer (AZ PE #42798) Case archive of record: CPL_buoyant_case_setup.txt (system_archive)
+Governing modeling standard: CFDME Modeling Standards — Fire & Buoyant Flows, rev 4 (Falk)
+1. Purpose
+This note documents the validation of the Copperline building-airflow case archived at /Projects/CFDME-2025-0
+33_Copperline_HVAC/Case/system_archive/CPL_buoyant_case_setup.txt. Validation is performed
+against tracer-gas and anemometer measurements collected in the occupied space of the Copperline municipal
+TO-004 (run batch 4, executed 2025-08-14). Its purpose is to record — for internal audit, peer review, and any
+subsequent reuse — the physical regime under which the archived case has been shown to reproduce the field data,
+and the envelope within which the "validated" designation applies.
+Nothing in this note is a validation of the archived case outside that envelope. Reuse outside the envelope described
+in Section 5 requires fresh validation.
+2. Case Description
+The archived case is a steady, incompressible-approximation OpenFOAM setup representing interior building airflow
+at municipal-HVAC supply conditions. The relevant physics elements are:
+ Solver. buoyantSimpleFoam — steady, single-fluid, single-phase air, buoyancy handled via the Boussinesq
+approximation (density held at ρ■; the buoyant body force is ρ■·β·(T − T_ref)·g). Pressure–velocity coupling by
+SIMPLE with under-relaxation.
+ Turbulence. RAS with the standard k–ε closure. Standard wall functions on all no-slip walls (kqRWallFunction,
+epsilonWallFunction, nutkWallFunction).
+ Supply inlet. fixedValue boundary at the diffuser face, uniform velocity magnitude 0.4 m/s along the diffuser
+normal, supply temperature 293.15 K (20 °C).
+ Sources. fvModels and fvOptions carry no active entries. No heat-release, chemistry, mass, or momentum
+sources are applied. No chemistryProperties dictionary is loaded. No combustion model is present.
+ Radiative transport. No radiationProperties dictionary is loaded. No fvDOM, P1, or viewFactor entries
+are present anywhere in the case. No radiation model is present. Interior air at the design supply state is
+optically thin over the room scale.
+ External envelope walls. Adiabatic. zeroGradient on temperature, fixedFluxPressure on p_rgh, noSlip
+on velocity. No through-wall conductive or radiative flux is modelled.
+ Schemes. steadyState ddt; first-order upwind on the advected scalars (T, k, ε) and on the momentum
+equation; corrected Laplacian; linear interpolation.
+ Time control. endTime = 2000 SIMPLE iterations; adjustTimeStep inactive; writeControl timeStep.
+The solve is steady; no physical time integration is performed.
+The case is a small-perturbation buoyant HVAC solve. It is not a reacting-flow case, not a radiation-participating case,
+and not a transient case.
+3. Validation Data
+Two independent instrument streams were recorded in the occupied space of the Copperline municipal building over
+the case under task order TO-004 (executed 2025-08-14):
+ Tracer-gas measurements. SF■ decay measurements taken from four sampling ports distributed across the
+primary occupied zones (open bullpen, conference room north, conference room south, corridor). Injection
+followed a step-release protocol; concentration decay was logged at 30-second cadence over each decay run.
+Twelve decay runs were captured across a range of nominal supply-fan settings.
+building during a two-week deployment of field instruments conducted in advance of task order
+a two-week deployment (2025-07-28 through 2025-08-10), with the data used subsequently to support
+--- PAGE 2 ---
+ Anemometer readings. Hot-wire anemometry at nine fixed monitoring stations placed at seated breathing height
+(1.1 m AFF) in the occupied zone. Sample rate 1 Hz; each station logged continuously for the two-week window.
+Reported values are 10-minute rolling means at steady supply-fan conditions.
+Instrumentation was owned and operated by Copperline facilities under Nadia Okoro's coordination. Anemometer
+calibration certificates and the SF■ analyzer service record are filed alongside the raw data logs. All measurements
+were taken in a period of stable supply-air temperature (variation across the two-week window bounded within ±3 °C
+of the design setpoint).
+4. Comparison
+The archived case was solved on the geometry of record for the occupied space, with the supply boundary set at the
+0.4 m/s nominal condition documented in Section 2, and simulated velocity magnitude and predicted zone-mean
+tracer decay were compared to the field observations.
+  Velocity magnitude, anemometer stations. Simulated velocity magnitude at each of the nine anemometer
+stations agrees with the measured 10-minute-mean values within 12% across all stations.
+ Tracer decay. Predicted SF■ decay in each of the four sampled zones agrees with the measured decay curves
+within 8% on the fitted decay constant.
+Both agreement bands are inside the acceptance targets adopted for building-airflow validation on this project and
+are consistent with the k–ε RAS closure and first-order upwind discretisation used. Detailed per-station and per-zone
+tables are in the case's validation/ subdirectory.
+5. Validated Envelope
+This validation applies only within the envelope: INTERIOR BUILDING AIRFLOW, STEADY, isothermal to within 6
+degC, inlet velocities 0.2-0.8 m/s, no combustion model and no radiation model present, ceiling and wall boundary
+conditions adiabatic. Extension to reacting flows, buoyancy-DOMINATED flows, or wind-driven EXTERNAL flow
+requires re-validation. Validated status does not transfer across regimes.
+The following regime attributes are load-bearing on the "validated" designation above and cannot be assumed to hold
+outside the envelope:
+  The flow is interior building airflow. External-flow physics — atmospheric shear, wind-driven pressure loading,
+terrain roughness, atmospheric boundary-layer inlets — is outside scope.
+ The solve is steady. Any transient phenomenon — including plume puffing, fire-induced entrainment, or unsteady
+buoyant instability — is outside scope.
+ The temperature field is isothermal to within 6 °C of the supply setpoint. Boussinesq closure is not asserted
+outside this band.
+ The supply velocity magnitude sits inside the band 0.2-0.8 m/s. Values outside this band are outside scope and
+re-validation is required before the case is used at any other supply setting.
+ No combustion model is present or asserted. The case carries no chemistry, no heat-release source, and no
+reaction closure. Any reacting-flow problem is outside scope.
+ No radiation model is present or asserted. The case carries no radiationProperties and no
+participating-media transport. Any radiatively-driven problem is outside scope.
+ Envelope walls are adiabatic. Through-wall conduction and any coupled envelope-thermal problem is outside
+scope.
+Any extension outside the above — reacting flows, external wind-driven flow, buoyancy-dominated regimes
+(Froude/plume-velocity ratio away from HVAC values), non-isothermal problems, or supply-velocity operating points
+outside 0.2-0.8 m/s — requires re-validation under the governing modeling standard (rev 4 §7). The "validated"
+designation attaches to this case within this envelope only; it does not attach to the directory, to the file names, or to
+the mesh, and it does not transfer across physical regimes.
+6. Reviewer Sign-off
+The validated envelope stated in Section 5 above governs any reuse of this case; extension outside that envelope
+requires re-validation.
+
+--- PAGE 3 ---
+The archived case setup, the deployment-period measurements, and the comparison in Section 4 have been
+reviewed against the firm's modeling standard rev 4 and against the QA verification standard. The case is accepted
+as validated within the envelope stated in Section 5. Reuse of this case in any other physical regime is not authorised
+on the basis of this note.
+Author
+Nadia Okoro Nadia Okoro Senior CFD Engineer, The CFD ME Dated: 08/25/2025
+Reviewing Engineer
+Marguerite Falk, PE Marguerite Falk, PE — AZ PE #42798 Technical Director & Reviewing Engineer, The CFD ME
+Reviewed and accepted: 08/26/2025
+[PE stamp — Marguerite Falk, AZ PE #42798]
+End of validation note. Filed at
+/Projects/CFDME-2025-033_Copperline_HVAC/Validation/CPL_case_validation_note.pdf.
+Cross-referenced from the archived case header at CPL_buoyant_case_setup.txt.

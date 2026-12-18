@@ -1,0 +1,157 @@
+--- PAGE 1 ---
+STATEMENT OF WORK
+Project Number: CFDME-2024-018 Project Title: External Aerodynamics Analysis — Fixed Body at High-Altitude
+Cruise Effective Date: 09/14/2024
+Client Dry Wash Aerospace Research 15810 N Cave Creek Rd Phoenix, AZ 85032
+Consultant The CFD Mechanical Engineer, LLC (d/b/a The CFD ME) 4820 E River Rd, Suite 220 Tucson, AZ 85718
+This Statement of Work ("SOW") is entered into as of the Effective Date shown above by and between Dry Wash
+Aerospace Research ("Client") and The CFD Mechanical Engineer, LLC ("Consultant"), each a "Party" and
+collectively the "Parties", and governs the engagement identified above.
+1. Purpose
+The Consultant will perform an external aerodynamics analysis of a fixed body operated by the Client at high-altitude
+cruise conditions. The analysis is scoped to characterize steady, compressible, non-reacting flow around the body at
+the Client's stated cruise altitude and Mach range, and to compare the resulting integrated force and surface pressure
+coefficients against Client-furnished wind-tunnel measurements for the same geometry.
+The Purpose of this engagement is limited to that aerodynamic characterization and wind-tunnel comparison. No
+aerothermal, propulsion, or environmental-effects analysis is contemplated by this SOW.
+2. Definitions
+For the purposes of this SOW:
+"Body" means the fixed-geometry test article identified in Attachment A (geometry package DWA-BODY-01),
+furnished by the Client in FreeCAD-native format together with a companion STEP export.
+"Cruise Envelope" means the operating envelope stated in Attachment A: altitude 40,000 ft nominal, freestream
+static conditions consistent with U.S. Standard Atmosphere at that altitude (freestream density 0.4 kg/m³ nominal),
+and freestream Mach number in the range 0.60 to 0.85.
+"High-altitude" refers to conditions within the Cruise Envelope defined above; the phrase is used throughout this
+SOW as shorthand for that envelope.
+"Non-reacting" means that the working fluid is treated as a single-phase, chemically inert ideal gas with fixed
+composition; no chemical source terms, no species transport beyond a single mixture, and no combustion sub-model
+are included.
+"Steady compressible flow" means a time-invariant solution of the compressible Reynolds-averaged Navier-Stokes
+equations with a suitable turbulence closure; the density is a solved field, not a constant.
+"Wind-tunnel comparison" means the side-by-side reporting of computed force coefficients (Cd, Cl, Cm) and
+surface pressure coefficient (Cp) traces at instrumented tap locations against the Client's wind-tunnel test data for the
+same Body geometry, at matched freestream Mach and Reynolds numbers.
+"Deliverables" means the items listed in Section 4.
+"Fees" means the amounts stated in Section 5.
+3. Scope of Work
+The Consultant's technical scope under this SOW is limited to the following, and expressly excludes all other work:
+3.1 In scope — High-altitude non-reacting external aerodynamics over a fixed body. The Consultant shall
+perform CFD simulation of the external flow field surrounding the Body over the Cruise Envelope defined in Section 2,
+treating the Body as a fixed (rigid, non-deforming) geometry and the flow as external (no internal ducting or
+propulsion path is modeled).
+3.2 In scope — Steady compressible flow. All solutions performed under this SOW shall be steady-state
+compressible RANS solutions. Time-accurate, unsteady, transient, or large-eddy formulations are outside the scope
+of this SOW.
+
+--- PAGE 2 ---
+3.3 Out of scope — NO thermal analysis. No thermal analysis of the Body or of the surrounding flow field is
+included in this SOW. The Consultant will not compute conjugate heat transfer, wall temperature distributions,
+aerothermal heating, viscous dissipation heating, thermal stress, or any other thermal quantity beyond what is
+intrinsic to the compressible RANS pressure solution. Adiabatic walls shall be assumed throughout.
+3.4 Out of scope — NO combustion scope. No combustion sub-model, no chemical kinetics, no species source
+terms, and no reacting-flow physics of any kind are within the scope of this SOW. The working fluid shall be treated
+as a single-phase, chemically inert ideal gas.
+3.5 Out of scope — NO radiation scope. No radiative transport model shall be applied to the Body or to the
+surrounding flow field. Neither participating-media radiation nor surface-to-surface radiation is within the scope of this
+SOW.
+3.6 In scope — Wind-tunnel-comparison-based validation. The Consultant's validation approach under this SOW
+is limited to direct comparison of computed force coefficients and surface pressure coefficients against the
+Client-furnished wind-tunnel data set identified in Attachment A. No other validation basis (flight-test, sub-scale
+free-flight, or first-principles) is contemplated. The validated envelope of any deliverable produced under this SOW
+extends only as far as the wind-tunnel data set covers, and only for the aerodynamic quantities that data set
+measures.
+3.7 Regime boundary. The Parties expressly acknowledge that the setup, results, and any validated status
+produced under this SOW pertain only to the physical regime described in Sections 3.1 through 3.6 above. Neither
+Party shall represent, and the Consultant does not warrant, that any work product hereunder is applicable,
+transferable, or validated for any other physical regime, including but not limited to reacting flows, radiatively
+participating media, low-altitude atmospheric boundary-layer flows, buoyancy-dominated flows, or flows with active
+thermal boundary conditions.
+4. Deliverables
+The Consultant shall furnish the following deliverables to the Client under this SOW:
+D-1. Case setup archive (TXT/plain-text form, HPC-portable) documenting the solver selection, freestream
+conditions, boundary condition set, turbulence closure, and mesh configuration used for each solved case.
+D-2. Mesh convergence study memorandum, applying Roache/Richardson grid-convergence-index (GCI)
+methodology to a three-grid sequence at the design cruise Mach point.
+D-3. Aerodynamic coefficients report (PDF): tabulated Cd, Cl, and Cm across the Cruise Envelope Mach range, with
+Cp distributions at the instrumented section cuts identified in Attachment A.
+D-4. Validation memorandum comparing D-3 results against the Client-furnished wind-tunnel data set, reporting
+model error E and validation uncertainty u_val per the Consultant's internal validation procedure, and stating in
+explicit terms the validated envelope of the analysis (high-altitude, non-reacting, external, fixed-body).
+D-5. Reviewer sign-off and Consultant's stamp block affixed to D-3 and D-4 by Gordon Selby, PE (AZ PE #48213),
+limited to CFD aerodynamic analysis. No fire-protection, structural, or airworthiness stamp is included in this
+engagement.
+All Deliverables shall be issued in the Consultant's standard project file-naming convention
+(CFDME-2024-018_<subject>_<revX>.<ext>) and filed under the Client's project folder.
+5. Fees
+The total fixed fee for the work described in Section 3 and the Deliverables listed in Section 4 is US$62,400, invoiced
+against the following milestone schedule:
+ Milestone
+Trigger
+Amount (USD)
+M-1
+SOW execution
+12,480
+M-2
+D-1 and D-2 delivered and accepted
+18,720
+M-3
+D-3 delivered and accepted
+18,720
+M-4
+D-4 and D-5 delivered and accepted;
+project close
+12,480
+
+--- PAGE 3 ---
+Invoices are payable net 30 days from receipt. Reasonable travel expenses, if any, shall be pre-approved in writing
+by the Client and invoiced at cost with receipts. No work outside the scope defined in Section 3 shall be performed
+under this SOW without a signed written change order executed by both Parties before performance.
+6. Confidentiality
+Each Party shall hold in confidence all non-public information disclosed to it by the other Party in connection with this
+SOW ("Confidential Information"), and shall not use such Confidential Information for any purpose other than
+performance of this SOW. Confidential Information includes, without limitation, the Body geometry and its metadata,
+the Client's wind-tunnel data set, the Client's Cruise Envelope operating parameters, and the Consultant's case-setup
+archives, mesh files, and analysis methodology.
+The obligations of this Section 6 shall survive termination or completion of this SOW for a period of five (5) years from
+the Effective Date. This Section 6 does not restrict either Party's use of information that (a) is or becomes publicly
+available through no breach of this SOW; (b) was rightfully in the receiving Party's possession before receipt from the
+disclosing Party; or (c) is independently developed by the receiving Party without reference to Confidential
+Information of the disclosing Party.
+7. Signatures
+The Parties, by the signatures of their duly authorized representatives below, agree to the terms of this Statement of
+Work as of the Effective Date.
+For Dry Wash Aerospace Research:
+Signature: /s/ Desmond Ferrara Name: Desmond Ferrara Title: Program Lead, Dry Wash Aerospace Research Date:
+09/14/2024
+For The CFD Mechanical Engineer, LLC:
+Signature: /s/ Gordon Selby, PE Name: Gordon Selby, PE Title: Owner & Principal Engineer, The CFD ME (AZ PE
+#48213) Date: 09/14/2024
+Attachment A — Referenced Materials (summary)
+ Geometry package DWA-BODY-01 (FreeCAD-native + STEP export), transmitted by Client under separate cover
+on 09/11/2023.
+ Cruise Envelope: altitude 40,000 ft nominal; freestream density 0.4 kg/m³ nominal; freestream Mach 0.60 to 0.85.
+ Client wind-tunnel data set: DWA-WT-2022-Q4 series, instrumented section cuts and force-balance runs as
+furnished with the geometry package.
+CLOSE-OUT ADDENDUM
+Project: CFDME-2024-018 — Dry Wash Aerospace, External Aerodynamics Analysis Date: 
+The Parties acknowledge and confirm that:
+1. All Deliverables D-1 through D-5 identified in Section 4 of the Statement of Work executed 09/14/2024 have been
+furnished by the Consultant and accepted by the Client.
+2. Milestones M-1 through M-4 have been invoiced by the Consultant and paid in full by the Client; no fees or
+reimbursables remain outstanding under this engagement.
+3. No change orders were executed against this SOW. No work outside the scope defined in Section 3 was
+performed.
+4. The validated envelope of the work performed under this engagement is, and remains, that stated in Section 3 of
+the SOW: high-altitude, non-reacting, external aerodynamics over a fixed body; steady compressible flow; NO
+thermal, NO combustion, NO radiation scope; wind-tunnel-comparison-based validation.
+5. Project CFDME-2024-018 is hereby closed. The confidentiality obligations of Section 6 of the SOW remain in effect
+through 09/14/2029 in accordance with their terms.
+12/10/2024
+--- PAGE 4 ---
+For Dry Wash Aerospace Research:
+Signature: /s/ Desmond Ferrara Name: Desmond Ferrara Title: Program Lead, Dry Wash Aerospace Research Date:
+For The CFD Mechanical Engineer, LLC:
+Signature: /s/ Gordon Selby, PE Name: Gordon Selby, PE Title: Owner & Principal Engineer, The CFD ME (AZ PE
+#48213) Date: 
+12/10/2024
+12/10/2024

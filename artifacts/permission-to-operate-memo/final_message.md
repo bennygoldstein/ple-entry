@@ -1,0 +1,25 @@
+- User Brief / Task Specification: 20
+- ISA-Corwyn-Office-Complex_Executed_Agreement.docx: 58
+- PXA-2023-0629_Corwyn_Commissioning_Checklist.pdf: 17
+- PXA-2023-0629_Corwyn_Witness_Test_Record_WT-0629-01.pdf: 18
+- PXA-2023-0629_Corwyn_Vexlar_Certificate_of_Conformance.pdf: 7
+- 2025-05-27_Wrenford_Electrical_Permit_WEP-25-0317.pdf: 2
+- 2025-07-02_Wrenford_Final_Approval_WEP-25-0317.pdf: 2
+- 2025-07-10_Corwyn_PTO_Request.pdf: 2
+- Tariff_Excerpt_S12_Interconnection.pdf: 12
+- DIS-01_Rev4_DER_Interconnection_Standard.pdf: 14
+- DPS-07_Rev2_Distribution_Protection_Standard.pdf: 14
+- TCS-02_Telemetry_Comms_Standard.pdf: 15
+- Witness_Test_Waiver_Procedure.pdf: 11
+- CEL-2025-Q2_Certified_Equipment_List.xlsx: 4
+- CEL-2024-Q4_Certified_Equipment_List.xlsx: 1
+- OG-17_Equipment_Deployment_Prioritization.pdf: 2
+- ERP-9_Engineering_Referral_Procedure.pdf: 1
+- Queue_Management_Withdrawal_Policy.docx: 1
+- 2025-06-27_Backlog_Review_Directive.docx: 3
+- SOC_PTO_Hold_Log.xlsx: 2
+- Completed_Sites_Awaiting_Equipment.xlsx: 1
+- PXA-2023-0629_Corwyn_Equipment_Schedule.xlsx: 6
+- PXA-2023-0629_Corwyn_Canopy_Cable_Schedule.xlsx: 1
+- PXA-2023-0629_Corwyn_Canopy_String_and_Combiner_Schedule.xlsx: 2
+- PXA-2023-0629_Corwyn_Monitoring_and_Communications_Schedule.xlsx: 2

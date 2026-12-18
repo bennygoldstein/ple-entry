@@ -1,0 +1,63 @@
+THE CFD ME
+Work Order — Contractor Assignment
+DRAFT (unsent) — Draft prepared 10/09/2025
+[ DRAFT WATERMARK — NOT ISSUED ]
+Work Order No.: WO-CPL-B4-2025  (draft — no number reserved in the WO log until issue)
+Draft prepared by: Gordon Selby, PE — Owner & Principal Engineer, The CFD ME
+Draft date: 10/09/2025
+Status: DRAFT — UNSENT
+1. Contractor
+2. Project Reference
+3. Governing Agreement
+This work order is issued under Copperline Task Order TO-004 dated 08/14/2025, which is issued under the Copperline MSA. All MSA terms apply.
+Precedence, in the event of conflict, runs Copperline MSA → TO-004 → this work order → any Mulshi rate schedule referenced herein.
+4. Scope of Work
+Contractor shall deliver, for Batch 4 of the Copperline municipal HVAC engagement, the thermal-comfort scenario matrix runs:
+Scenario count: sixteen (16) thermal-comfort scenarios drawn from the Batch 4 scenario list previously transmitted to Contractor by the CFD ME project manager.
+Case setup baseline: the validated Copperline building-airflow case setup (buoyantSimpleFoam, steady, k-epsilon; 0.4 m/s interior inlet; adiabatic external walls). No change to solver stack or physical models is authorized under this work order.
+Post-processing: each scenario post-processed with the standard Batch rollup templates (PMV/PPD field summaries, occupied-zone temperature bands, draft-risk index by zone, CSV export per the firm cross-boundary data format).
+Deliverable format: one CSV rollup per scenario plus a single consolidated CSV index; no workbook deliverables. File naming per firm convention (CFDME-2025-033_B4_<scenario_id>_rev<X>.csv).
+Acceptance: deliverables accepted upon CFD ME project-manager sign-off against the Batch 4 scenario list and the standard rollup schema.
+5. Rate
+USD $62.00 per hour, per the Mulshi rate schedule on file with the CFD ME (rate effective for calendar year 2025). No premium hours, weekend hours, or expedite surcharges are authorized under this work order.
+6. Estimated Hours
+Estimated: 90 hours
+Cap (not-to-exceed): 100 hours
+Contractor shall notify the CFD ME project manager in writing upon reaching 80 hours cumulative on this work order. Hours in excess of the 100-hour cap require a written amendment prior to performance.
+7. Total (Estimated)
+90 hours × $62.00/hour = USD $5,580.00 at the estimate; not to exceed USD $6,200.00 at the 100-hour cap.
+Invoicing on Contractor's standard month-end cycle, referencing WO-CPL-B4-2025 and CFDME-2025-033.
+8. Committed Delivery
+10/17/2025 — full Batch 4 scenario matrix (all sixteen scenarios) plus consolidated rollup index delivered to the CFD ME project manager by 17:00 MST.
+This delivery date holds the committed Batch 4 milestone and is treated as a firm commitment absorbing the projected 8-day slip noted in the Batch 4 capacity note.
+9. Place of Performance
+Place of Performance: __________________________________________________
+(template field — to be completed prior to issue)
+10. Approvals
+Both signatures below are required prior to issue. This work order has no force until countersigned.
+For The CFD ME:
+Signature: ______________________________
+Name: Gordon Selby, PE
+Title: Owner & Principal Engineer
+AZ PE #48213
+Date: __________
+For Mulshi Simulation Labs Pvt Ltd:
+Signature: ______________________________
+Name: Rohan Kulkarni
+Title: Principal
+Date: __________
+DRAFT — prepared 10/09/2025 by Gordon Selby, PE. Not issued. Not transmitted to Contractor. Retain in /Firm/Ops/Mulshi/ pending review.
+
+--- TABLE 1 ---
+Contractor legal name | Mulshi Simulation Labs Pvt Ltd
+Trade name | Mulshi Simulation Labs
+Address | Plot 42, Baner Rd, Aundh, Pune, Maharashtra 411045, India
+Principal contact | Rohan Kulkarni
+Contact email | rkulkarni@mulshisim.in
+Contact telephone | +91 20 5555 0198
+--- TABLE 2 ---
+CFD ME project number | CFDME-2025-033
+Project name | Copperline Municipal HVAC
+End client | Copperline Mechanical Contractors, Tucson, AZ
+Batch reference | Batch 4 — thermal-comfort scenario matrix
+CFD ME project manager | Gordon Selby, PE

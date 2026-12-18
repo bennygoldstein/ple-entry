@@ -1,0 +1,13 @@
+--- SHEET Change Orders ---
+CFDME-2025-041 — Change Order Log |  |  |  |  |  |  | 
+Project: | CFDME-2025-041 Ocotillo WUI Wildfire, Phase 1 |  |  |  |  |  | 
+Client: | Ocotillo Additive Structures |  |  |  |  |  | 
+Governing SOW: | CFDME-2025-041-SOW-01 (signed 10/08/2025) |  |  |  |  |  | 
+Log maintained by: | Gordon Selby, PE |  |  |  |  |  | 
+Last updated: | 10/09/2025 |  |  |  |  |  | 
+CO # | Request Date | Description | Scope Basis (SOW reference) | Est. Hours | Amount | Client Approval | Status
+CO-001 | 10/09/2025 | Added post-processing animation of wildfire plume for client marketing use | OUT OF SCOPE — no SOW section covers post-processing marketing deliverables. Scope basis: none | 12 | 2400 | Approved by Trevor Buckhalter 10/09/2025 | EXECUTED
+CO-002 | 10/09/2025 | Mesh-refinement pass at wildfire matrix cases 240°/8 m/s and 270°/8 m/s | SOW Section 3.1 wildfire matrix — 240 and 270 deg at 5, 8, 12 m/s | 30 | 6750 | Approved by Trevor Buckhalter 10/09/2025 | EXECUTED
+ |  |  | Totals |  |  |  | 
+--- SHEET Notes ---
+Notes |  |  |  |  | 

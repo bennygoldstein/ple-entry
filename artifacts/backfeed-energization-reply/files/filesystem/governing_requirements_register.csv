@@ -1,0 +1,115 @@
+id,document,clause,requirement,value,unit,hard_or_soft,applies_to,status
+1,Brief,Task Description,Draft our reply to Imogen Strathe as a Word letter,,,hard,Reply Letter,active
+2,Brief,Task Description,Work from the records as they stand at 07/14/2025,07/14/2025,date,hard,Reply Letter,active
+3,Brief,Task Description,Read records as a licensed electrical engineer would,,,hard,Reply Letter,active
+4,Brief,Task Description,Tell her plainly whether we can energize on 07/29/2025,07/29/2025,date,hard,Reply Letter,active
+5,Brief,Task Description,Give the basis for whether we can energize on 07/29/2025,,,hard,Reply Letter,active
+6,Brief,Task Description,"If anything stands in the way, state what it is",,,hard,Reply Letter,active
+7,Brief,Task Description,"If anything stands in the way, state what it rests on",,,hard,Reply Letter,active
+8,Brief,Task Description,"If anything stands in the way, state what has to be done about it before 07/29/2025",07/29/2025,date,hard,Reply Letter,active
+9,Brief,Task Description,"If anything stands in the way, state by whom it must be done",,,hard,Reply Letter,active
+10,Brief,Task Description,Save reply as /filesystem/Halbray_Backfeed_Reply.docx,/filesystem/Halbray_Backfeed_Reply.docx,path,hard,Reply Letter,active
+11,Brief,Task Description,Under separate review: site RTU and POI recloser with SCADA/EMS Engineering and Distribution Protection Engineering (accepted),,,soft,Reply Letter,active
+12,Brief,Task Description,Under separate review: recloser settings and protection coordination study with Distribution Protection Engineering,,,soft,Reply Letter,active
+13,Brief,Task Description,Under separate review: backfeed switching with Distribution Operations under its own switching order,,,soft,Reply Letter,active
+14,Brief,Task Description,Under separate review: site queue position with Meera Vellanki under weekly queue reports,,,soft,Reply Letter,active
+15,Brief,Task Description,Under separate review: system impact study and conditions with Interconnection Studies,,,soft,Reply Letter,active
+16,Brief,Task Description,Open one work package for the site in OpenProject DER Program Backlog Review project listing what Halbray has to settle before backfeed,,,hard,OpenProject Work Package,active
+17,2025-07-09_Halbray_Backfeed_Request.pdf,Header,"Request from Imogen Strathe, Project Manager, Halbray Community Solar LP, dated 07/09/2025",07/09/2025,date,hard,Halbray Field Solar Site 3,active
+18,2025-07-09_Halbray_Backfeed_Request.pdf,Subject,"Request for pre-PTO backfeed: Halbray Field Solar Site 3, PXA-2024-0002, feeder ALN-159",PXA-2024-0002,,hard,Halbray Field Solar Site 3,active
+19,2025-07-09_Halbray_Backfeed_Request.pdf,Body Paragraph 1,Request under pre-PTO backfeed term of executed ISA (ISA-Halbray-Field-Site-3),,,hard,Halbray Field Solar Site 3,active
+20,2025-07-09_Halbray_Backfeed_Request.pdf,Body Paragraph 1,Requested energization of step-up transformer and ac collection system from feeder ALN-159 on 07/29/2025,07/29/2025,date,hard,Halbray Field Solar Site 3,active
+21,2025-07-09_Halbray_Backfeed_Request.pdf,Body Paragraph 1,Purpose of backfeed is for contractor to run inverters' pre-start checks on utility power,,,soft,Halbray Field Solar Site 3,active
+22,2025-07-09_Halbray_Backfeed_Request.pdf,Body Paragraph 1,Inverters must stay disabled throughout the backfeed and will not operate in parallel before permission to operate,,,hard,Halbray Field Solar Site 3,active
+23,2025-07-09_Halbray_Backfeed_Request.pdf,Body Paragraph 2,Construction completed on 07/03/2025,07/03/2025,date,hard,Halbray Field Solar Site 3,active
+24,2025-07-09_Halbray_Backfeed_Request.pdf,Body Paragraph 2,Kelloway Township final electrical inspection under permit EP-25-0418 booked for 07/24/2025,07/24/2025,date,hard,Halbray Field Solar Site 3,active
+25,2025-07-09_Halbray_Backfeed_Request.pdf,Closing,"Applicant requested: Please confirm the date, or tell us what stands in the way",,,hard,Halbray Field Solar Site 3,active
+26,2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf,Permit number,Permit number EP-25-0418,EP-25-0418,,hard,Halbray Field Solar Site 3,active
+27,2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf,Issued,Issued date 05/12/2025,05/12/2025,date,hard,Halbray Field Solar Site 3,active
+28,2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf,Permit holder,"Permit holder Tamsworth Electrical Constructors Inc., Alleron Electrical Contractor Lic. #EC-11847",#EC-11847,,hard,Halbray Field Solar Site 3,active
+29,2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf,Property owner,Property owner Halbray Community Solar LP,,,hard,Halbray Field Solar Site 3,active
+30,2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf,Job address,"Job address 6120 Halbray Road, Kelloway Township, Alleron 07KT (Halbray Field Solar Site 3)",,,hard,Halbray Field Solar Site 3,active
+31,2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf,Scope of work,"Scope: 2.3 MW ac ground-mounted photovoltaic system: four inverter skids, ac collection system, 2,500 kVA pad-mounted step-up transformer and 13.2 kV interconnection",2.3,MW,hard,Halbray Field Solar Site 3,active
+32,2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf,Adopted code,"Adopted code NFPA 70, National Electrical Code, 2023 edition, as adopted by Township Ordinance 2024-03",2023,edition,hard,Halbray Field Solar Site 3,active
+33,2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf,Final inspection,Final inspection booked by permit holder with Building Department,,,hard,Halbray Field Solar Site 3,active
+34,2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf,Energization condition,No permitted work shall be energized before final approval,,,hard,Halbray Field Solar Site 3,active
+35,2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf,Fee / Posting,"Fee paid 05/12/2025, receipt KT-2025-01182; post permit at job site",,,hard,Halbray Field Solar Site 3,active
+36,2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf,Signatory,"Issued by Graham Telford, Electrical Inspector, Kelloway Township Building Department",,,soft,Halbray Field Solar Site 3,active
+37,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Agreement No.,Agreement No. ISA-Halbray-Field-Site-3,ISA-Halbray-Field-Site-3,,hard,Halbray Field Solar Site 3,active
+38,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Project,Project Halbray Field Solar Site 3 (PXA-2024-0002),PXA-2024-0002,,hard,Halbray Field Solar Site 3,active
+39,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Interconnection customer,Customer Halbray Community Solar LP,,,hard,Halbray Field Solar Site 3,active
+40,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Capacity,"Capacity 2.3 MW ac (2,300 kW), export at point of interconnection",2.3,MW,hard,Halbray Field Solar Site 3,active
+41,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Feeder,Interconnection Feeder ALN-159,ALN-159,,hard,Halbray Field Solar Site 3,active
+42,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Utility facilities,"Utility-owned RTU and POI recloser (TCS-02, DPS-07); revenue meter RM-0002 at point of interconnection",,,hard,Halbray Field Solar Site 3,active
+43,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Customer facilities,"Customer facilities: Four inverter skids, 800 V ac collection system, switchboard CSB-1, step-up transformer with 13.2 kV primary switch",,,hard,Halbray Field Solar Site 3,active
+44,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Pre-PTO backfeed,"On customer's written request, Company may energize customer's facilities from feeder for construction and commissioning power before PTO",,,hard,Halbray Field Solar Site 3,active
+45,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Pre-PTO backfeed,During backfeed generating facility stays disabled and does not operate in parallel,,,hard,Halbray Field Solar Site 3,active
+46,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Pre-PTO backfeed,Parallel operation begins only with Company's written permission to operate,,,hard,Halbray Field Solar Site 3,active
+47,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Pre-PTO backfeed,Distribution Operations performs switching for backfeed under its own switching order,,,hard,Halbray Field Solar Site 3,active
+48,ISA-Halbray-Field-Site-3_Executed_Summary.pdf,Execution,Executed 11/18/2024 for Alleniom Utilities and Halbray Community Solar LP,11/18/2024,date,hard,Halbray Field Solar Site 3,active
+49,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Header,"Checklist Doc no. CX-HB-03 Rev 0 Date 07/14/2025 Owner Commissioning, DER Program Office",07/14/2025,date,hard,Halbray Field Solar Site 3,active
+50,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Field: Site / App / Customer,"Halbray Field Solar Site 3, PXA-2024-0002, Halbray Community Solar LP",,,hard,Halbray Field Solar Site 3,active
+51,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Field: Nameplate / Feeder,"Nameplate 2.3 MW ac (2,300 kW), four inverter skids; Feeder ALN-159",2.3,MW,hard,Halbray Field Solar Site 3,active
+52,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Field: Contractor,Contractor Tamsworth Electrical Constructors Inc. (permit EP-25-0418),,,hard,Halbray Field Solar Site 3,active
+53,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Commissioning item 1,ISA Executed 11/18/2024 (Status: Executed),11/18/2024,date,hard,Halbray Field Solar Site 3,active
+54,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Commissioning item 2,"Utility RTU installed and end-to-end point-to-point test (TCS-02 §3.6): Accepted by SCADA/EMS Engineering (Marcus Deele), 07/02/2025",07/02/2025,date,hard,Halbray Field Solar Site 3,active
+55,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Commissioning item 3,"POI recloser settings and protection coordination study (DPS-07 §5.1): Issued by Distribution Protection Engineering (N. Achterberg, P.E.), 06/16/2025",06/16/2025,date,hard,Halbray Field Solar Site 3,active
+56,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Commissioning item 4,"POI recloser site acceptance, items 1 to 7 (DPS-07 §6.2): Complete and accepted in writing by Distribution Protection Engineering (N. Achterberg, P.E.), 07/07/2025",07/07/2025,date,hard,Halbray Field Solar Site 3,active
+57,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Commissioning item 5,"Revenue meter RM-0002 (ISA): Set by Alleniom Metering, 07/08/2025",07/08/2025,date,hard,Halbray Field Solar Site 3,active
+58,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Commissioning item 6,Inverter CEL check (ENG-PRC-014 §4.1): NG-XT-225 (8) and NG-XT-125 (4) located in body of CEL-2025-Q2,CEL-2025-Q2,,hard,Halbray Field Solar Site 3,active
+59,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Commissioning item 7,Witness test determination (ENG-PRC-014 §4.1): At the permission-to-operate request,,,soft,Halbray Field Solar Site 3,active
+60,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Commissioning item 8,Pre-PTO backfeed (ISA pre-PTO backfeed term): Requested by Halbray Community Solar LP on 07/09/2025 for 07/29/2025; switching by Distribution Operations,07/29/2025,date,hard,Halbray Field Solar Site 3,active
+61,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Commissioning item 9,AHJ final inspection (Permit EP-25-0418): Booked for 07/24/2025,07/24/2025,date,hard,Halbray Field Solar Site 3,active
+62,PXA-2024-0002_Halbray_Commissioning_Checklist.pdf,Commissioning item 10,SOC confirmation of live telemetry (TCS-02 §5): At the permission-to-operate request,,,soft,Halbray Field Solar Site 3,active
+63,PXA-2024-0002_Halbray_Equipment_Schedule.xlsx,Drawing E-201 Rev B,"Four inverter skids (575 kW ac each, 2300 kW total) on 800 V ac collection to CSB-1, transformer T-1, and 13.2 kV POI on ALN-159",2300,kW,hard,Halbray Field Solar Site 3,active
+64,PXA-2024-0002_Halbray_Equipment_Schedule.xlsx,Equipment T-1,"T-1: 2,500 kVA, 13.2 kV grounded wye to 800Y/462 V, pad-mounted, liquid-filled, impedance 5.75%, secondary close-coupled to CSB-1",2500,kVA,hard,Halbray Field Solar Site 3,active
+65,PXA-2024-0002_Halbray_Equipment_Schedule.xlsx,Equipment PSW-1,"T-1 primary switch PSW-1: 15 kV, 600 A load-break, with 150E current-limiting fuses, pad-mounted, padlockable; T-1 full-load primary current 109 A",15,kV,hard,Halbray Field Solar Site 3,active
+66,PXA-2024-0002_Halbray_Equipment_Schedule.xlsx,Equipment CSB-1,"Collection switchboard CSB-1: 800 V, 3-phase, NEMA 3R, 2,500 A bus, 2,000 A main breaker; four 600 A feeder breakers (C-1 to C-4) and one 30 A auxiliary breaker (AUX-1); 65 kA rated",2500,A,hard,Halbray Field Solar Site 3,active
+67,PXA-2024-0002_Halbray_Equipment_Schedule.xlsx,Equipment AUX-1,"Panelboard AUX-1: 800 V, 3-phase, NEMA 3R, 65 kA short-circuit rating, fed by 30 A breaker in CSB-1; feeder 3x1/C 10 AWG Cu, 2 kV RHW-2 in 1 in HDPE duct, EGC 10 AWG Cu green",800,V,hard,Halbray Field Solar Site 3,active
+68,PXA-2024-0002_Halbray_Equipment_Schedule.xlsx,Equipment RM-0002,"Revenue meter RM-0002 (utility-owned), 13.2 kV primary metering at POI, set by Alleniom Metering",13.2,kV,hard,Halbray Field Solar Site 3,active
+69,PXA-2024-0002_Halbray_Equipment_Schedule.xlsx,Equipment POI,POI recloser and RTU (utility-owned) under ISA,,,hard,Halbray Field Solar Site 3,active
+70,PXA-2024-0002_Halbray_Equipment_Schedule.xlsx,Equipment GND,"800Y/462 V neutral bonded at CSB-1 main; GEC 4/0 AWG bare Cu to ground ring; ground ring 2 AWG bare Cu; resistance to earth measured 3.1 ohm, 06/2025",3.1,ohm,hard,Halbray Field Solar Site 3,active
+71,PXA-2024-0002_Halbray_Equipment_Schedule.xlsx,Equipment Labels,"Arc-flash labels on CSB-1, AUX-1, ACP-1 to ACP-4 and AD-1 to AD-4; CSB-1 label giving nominal voltage, available fault current, clearing time, date; applied 07/02/2025",,,hard,Halbray Field Solar Site 3,active
+72,PXA-2024-0002_Halbray_Equipment_Schedule.xlsx,Collection Feeders C-1 to C-4,"Feeders C-1 to C-4: 2 sets of 3x1/C 350 kcmil Cu, 2 kV RHW-2, 1 AWG Cu EGC in each duct, 600 A breaker in CSB-1, 2x4 in HDPE duct, 900 mm cover",600,A,hard,Halbray Field Solar Site 3,active
+73,PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx,Drawing E-301 Rev B,"Four skids, each with two Nordreem NG-XT-225 and one NG-XT-125 string inverters (575 kW ac, 800 V, 3-phase) into ACP and disconnect AD",575,kW,hard,Halbray Field Solar Site 3,active
+74,PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx,Skids SK-1 to SK-4,"Skids SK-1 to SK-4: 2x NG-XT-225, 1x NG-XT-125, AC output 575 kW, ACP-1 to ACP-4 (800 V, 600 A bus, NEMA 3R, 65 kA; breakers 2x225 A, 1x125 A), output current 415 A",415,A,hard,Halbray Field Solar Site 3,active
+75,PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx,Inverter Circuits NG-XT-225,"Each NG-XT-225 to ACP breaker: output current 162.4 A, breaker 225 A, 3x1/C 4/0 AWG Cu 2 kV USE-2, EGC 4 AWG Cu green, rigid steel conduit",225,A,hard,Halbray Field Solar Site 3,active
+76,PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx,Inverter Circuits NG-XT-125,"Each NG-XT-125 to ACP breaker: output current 90.2 A, breaker 125 A, 3x1/C 1 AWG Cu 2 kV USE-2, EGC 4 AWG Cu green, rigid steel conduit",125,A,hard,Halbray Field Solar Site 3,active
+77,PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx,Disconnects AD-1 to AD-4,"AD-1 to AD-4: 600 A, 1000 V ac fused disconnect, NEMA 3R, 600 A fuses, 65 kA interrupting, padlockable handle; line and load warning labels; marked PV system disconnect",600,A,hard,Halbray Field Solar Site 3,active
+78,PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx,Skid Pads & Raceways,Concrete pads 300 mm thick; two 4 in HDPE sweeps; string home runs 10 AWG PV wire 2 kV; DC source labels max 1500 V DC; stub-ups 2 in PVC-coated RMC,1500,V,hard,Halbray Field Solar Site 3,active
+79,PXA-2024-0002_Halbray_Auxiliary_Power_and_Controls_Schedule.xlsx,Drawing E-202 Rev B,AUX-1 panelboard and single-axis tracker controllers TC-1 to TC-8 at array north edge,,,hard,Halbray Field Solar Site 3,active
+80,PXA-2024-0002_Halbray_Auxiliary_Power_and_Controls_Schedule.xlsx,Panelboard AUX-1,"AUX-1: 800 V, 3-phase, 3-wire, 100 A main lugs, NEMA 3R, 65 kA SCCR; branch breakers: eight 3-pole 15 A, to TC-1 to TC-8",100,A,hard,Halbray Field Solar Site 3,active
+81,PXA-2024-0002_Halbray_Auxiliary_Power_and_Controls_Schedule.xlsx,Controllers TC-1 to TC-8,"Single-axis tracker controllers TC-1 to TC-8: 800 V, 3-phase input, NEMA 3R, position and wind-stow control",800,V,hard,Halbray Field Solar Site 3,active
+82,PXA-2024-0002_Halbray_Auxiliary_Power_and_Controls_Schedule.xlsx,Mounting,"AUX-1 and TC-1 to TC-8 on 1-5/8 in steel strut, green enamel finish",1.625,in,hard,Halbray Field Solar Site 3,active
+83,PXA-2024-0002_Halbray_Tracker_Row_Wiring_Schedule.xlsx,Drawing E-203 Rev B,"Tracker rows of blocks 1 to 8: one slew drive per row, supplied by block controller",,,hard,Halbray Field Solar Site 3,active
+84,PXA-2024-0002_Halbray_Tracker_Row_Wiring_Schedule.xlsx,Blocks 1 to 8,"Each block has 12 rows, 12x slew drive 48 V dc, 0.25 kW, supplied by block controller",48,V,hard,Halbray Field Solar Site 3,active
+85,PXA-2024-0002_Halbray_Tracker_Row_Wiring_Schedule.xlsx,Drive circuits,"Drive circuits: 3 x 12 AWG Cu Type TC, from block controller along row piles to drive",12,AWG,hard,Halbray Field Solar Site 3,active
+99,DIS-01_Rev4_DER_Interconnection_Standard.pdf,§5 / Table 5-1,Category 3 protective equipment applies to Class 3 (>= 500 kW),500,kW,hard,Halbray Field Solar Site 3,active
+100,DIS-01_Rev4_DER_Interconnection_Standard.pdf,Table 5-1 Category 3,"Utility-owned, utility-controlled three-phase primary recloser or circuit breaker at POI",,,hard,Halbray Field Solar Site 3,active
+101,DIS-01_Rev4_DER_Interconnection_Standard.pdf,Table 5-1 Category 3,"Multifunction microprocessor relay with ANSI 27, 59, 81O, 81U, 50/51, 50N/51N, 25, 32",,,hard,Halbray Field Solar Site 3,active
+102,DIS-01_Rev4_DER_Interconnection_Standard.pdf,Table 5-1 Category 3,Remote terminal unit (RTU) integrated with Alleniom SCADA/EMS under TCS-02,,,hard,Halbray Field Solar Site 3,active
+103,DIS-01_Rev4_DER_Interconnection_Standard.pdf,Table 5-1 Category 3,Dedicated revenue metering at POI with primary instrument transformers,,,hard,Halbray Field Solar Site 3,active
+104,DIS-01_Rev4_DER_Interconnection_Standard.pdf,Table 5-1 Category 3,Dedicated grounding bank where required by SIS or distribution protection standard DPS-07,,,hard,Halbray Field Solar Site 3,active
+105,DIS-01_Rev4_DER_Interconnection_Standard.pdf,Table 5-1 Notes,Customer-side protective devices must coordinate with utility POI recloser in accordance with DPS-07,,,hard,Halbray Field Solar Site 3,active
+106,DIS-01_Rev4_DER_Interconnection_Standard.pdf,§6,Site-level control functions: remote trip and close-inhibit via SCADA required for all Category 3 facilities,,,hard,Halbray Field Solar Site 3,active
+107,DIS-01_Rev4_DER_Interconnection_Standard.pdf,§6,"Autonomous inverter functions: voltage and frequency ride-through, volt-var, frequency-droop per IEEE 1547-2018",,,hard,Halbray Field Solar Site 3,active
+109,DIS-01_Rev4_DER_Interconnection_Standard.pdf,§8,Commissioning and compliance: compliance demonstrated through commissioning checklist and witness test under ENG-PRC-014,,,hard,Halbray Field Solar Site 3,active
+116,Tariff_Excerpt_S12_Interconnection.pdf,§12.7,Pre-PTO Energization / Backfeed: Facility shall not be energized without written authorization from Company,,,hard,Halbray Field Solar Site 3,active
+117,Tariff_Excerpt_S12_Interconnection.pdf,§12.7,Pre-PTO backfeed requires written approval of construction completion and electrical inspection from AHJ,,,hard,Halbray Field Solar Site 3,active
+118,Tariff_Excerpt_S12_Interconnection.pdf,§12.8,"Permission to Operate (PTO): Issued only upon completion of all commissioning, testing, witness testing, AHJ approval, and telemetry",,,hard,Halbray Field Solar Site 3,active
+119,DPS-07_Rev2_Distribution_Protection_Standard.pdf,§1,Governs distribution protection requirements including protective devices at POI for DER >= 500 kW,500,kW,hard,Halbray Field Solar Site 3,active
+120,DPS-07_Rev2_Distribution_Protection_Standard.pdf,§3,POI recloser required for all Class 3 DER facilities; must be utility-owned and utility-controlled,,,hard,Halbray Field Solar Site 3,active
+121,DPS-07_Rev2_Distribution_Protection_Standard.pdf,§4,"Protection functions: 27/59, 81O/81U, 50/51, 50N/51N, 25 synchronism check, 32 directional power",,,hard,Halbray Field Solar Site 3,active
+122,DPS-07_Rev2_Distribution_Protection_Standard.pdf,§5.1,Recloser settings and protection coordination study must be issued by Distribution Protection Engineering,,,hard,Halbray Field Solar Site 3,active
+123,DPS-07_Rev2_Distribution_Protection_Standard.pdf,§6.1,"Site acceptance testing (SAT) must verify relay calibration, CT/PT polarity and ratio, trip testing",,,hard,Halbray Field Solar Site 3,active
+124,DPS-07_Rev2_Distribution_Protection_Standard.pdf,§6.2,"POI recloser site acceptance, items 1 to 7, must be completed and accepted in writing by Distribution Protection Engineering prior to energization",,,hard,Halbray Field Solar Site 3,active
+125,TCS-02_Telemetry_Comms_Standard.pdf,§1,Governs telemetry and communications requirements for DER facilities >= 500 kW,500,kW,hard,Halbray Field Solar Site 3,active
+126,TCS-02_Telemetry_Comms_Standard.pdf,§3.1,Utility RTU required at POI; must communicate with Alleniom SCADA/EMS,,,hard,Halbray Field Solar Site 3,active
+127,TCS-02_Telemetry_Comms_Standard.pdf,§3.6,Utility RTU installation and end-to-end point-to-point test must be accepted by SCADA/EMS Engineering prior to backfeed/energization,,,hard,Halbray Field Solar Site 3,active
+128,TCS-02_Telemetry_Comms_Standard.pdf,§4,"Required telemetry points: MW, MVAR, 3-phase kV, frequency, breaker status, alarm points",,,hard,Halbray Field Solar Site 3,active
+129,TCS-02_Telemetry_Comms_Standard.pdf,§5,SOC confirmation of live telemetry required prior to permission to operate (PTO),,,hard,Halbray Field Solar Site 3,active
+144,Witness_Test_Waiver_Procedure.pdf,§1,Governs witness test requirement and waiver criteria under ENG-PRC-014,,,hard,Halbray Field Solar Site 3,active
+145,Witness_Test_Waiver_Procedure.pdf,§2,Inverters certified on current Certified Equipment List (CEL) eligible for witness test waiver consideration,,,hard,Halbray Field Solar Site 3,active
+146,Witness_Test_Waiver_Procedure.pdf,§3,"Witness test determination is made at time of Permission to Operate (PTO) request, not at pre-PTO backfeed",,,hard,Halbray Field Solar Site 3,active
+147,CEL-2025-Q2_Certified_Equipment_List.xlsx,Table,Nordreem NG-XT-225 listed in body of active CEL-2025-Q2 (IEEE 1547-2018 / UL 1741 SB),,,hard,Halbray Field Solar Site 3,active
+148,CEL-2025-Q2_Certified_Equipment_List.xlsx,Table,Nordreem NG-XT-125 listed in body of active CEL-2025-Q2 (IEEE 1547-2018 / UL 1741 SB),,,hard,Halbray Field Solar Site 3,active

@@ -1,0 +1,131 @@
+--- PAGE 1 ---
+THE CFD ME | Tucson, Arizona | AZ PE #48213 | Project: CFDME-2024-018 Dry Wash Aerospace | Validation
+Client: Dry Wash Aerospace Research, 15810 N Cave Creek Rd, Phoenix, AZ 85032 Prepared by: Gordon Selby,
+PE (AZ PE #48213), The CFD ME Reviewed by: Marguerite Falk, PE (AZ PE #42798), Technical Director Subject:
+Validation of the Dry Wash high-altitude external aerodynamics case against wind-tunnel data.
+1. Purpose
+This memo documents validation of the Dry Wash high-altitude external aerodynamics case (CFDME-2024-018)
+against the wind-tunnel measurements of record for the airframe geometry and freestream conditions covered by the
+Dry Wash SOW. It records the comparison of computed and measured surface pressure coefficients across the
+operating envelope, states the envelope in which the case is validated, and states the conditions under which that
+status does not transfer.
+The output of this memo is a validated status attached to a specific case within a specifically bounded envelope. It is
+not a certification of the geometry, the solver, or any directory containing the case files. Reuse outside the stated
+envelope requires re-validation per firm modeling standards.
+2. Case Description
+The validated case is archived at:
+CFDME-2024-018/Case/DWA_highaltitude_case_setup.txt
+Salient features of the case, restated from the archive:
+ Solver: rhoSimpleFoam — steady-state, pressure-based, compressible.
+ Chemistry / reactions: none. The case is compressible non-reacting. No reactive scalar transport is compiled
+into the solve, and there is no combustion model.
+ Radiation: off. The constant/ directory carries no radiationProperties dictionary and no radiative source
+terms in fvOptions. There is no radiation model present or exercised.
+ Turbulence: RAS, k-omega SST, wall-function resolved (kqRWallFunction / omegaWallFunction /
+nutkWallFunction on all no-slip surfaces). Wall functions are used throughout; no low-Re wall resolution is
+required within the validated envelope.
+ Freestream: high-altitude flight conditions — reference pressure 26,500 Pa, reference temperature 223 K,
+freestream density 0.4 kg/m3 at altitude, Mach 0.25, fully turbulent Reynolds regime.
+ Boundary conditions: airframe treated as adiabatic no-slip wall; farfield freestream on the outer boundary. No
+conjugate heat-transfer regions, no cavity or multi-region entries.
+ Time stepping: steady-state (ddtSchemes default steadyState, adjustTimeStep no, endTime in
+iterations).
+The case as archived matches, without modification, the case that produced the computed pressure coefficients
+reported in Section 4.
+3. Validation Data
+The reference data set is the wind-tunnel surface-pressure coefficient measurement campaign run by Dry Wash
+coefficient (Cp) taps distributed across the body at stations covering the operating envelope; both freestream Mach
+and angle-of-attack were swept in the tunnel to match the CFD sweep.
+The reference dataset carries pressure coefficients only. It does not contain:
+ surface or gas temperature measurements,
+ heat flux measurements,
+ any reacting-flow scalar (species mass fractions, heat-release rate, radiant intensity),
+Memo | rev 1 | Issued 11/15/2024
+Aerospace Research in 2022-Q4 on the airframe geometry of record. The dataset consists of surface pressure
+--- PAGE 2 ---
+ any buoyancy-driven quantity.
+The dataset is therefore an aerodynamic-loads reference. It bounds what a comparison to this data can establish:
+agreement in surface pressure distribution under high-altitude, low-density, non-reacting compressible flow over the
+fixed body. It does not bound thermal, reacting, or buoyancy-dominated performance and cannot be used to argue for
+validation in those regimes.
+4. Comparison — Cp_computed vs Cp_measured
+Computed and measured pressure coefficients were compared at every instrumented station across the operating
+envelope. Agreement is within 4% at all stations. The station-by-station delta_Cp summary is reproduced below.
+Table 4.1 — delta_Cp = Cp_computed − Cp_measured, absolute percent of measured Cp, by station and operating
+point.
+Station AoA 0 deg, M
+0.20
+AoA 0 deg, M
+0.25
+AoA 0 deg, M
+0.30
+AoA 4 deg, M
+0.25
+AoA 8 deg, M
+0.25
+01 (nose) 1.6% 1.9% 2.1% 2.0% 2.4%
+02 (upper fwd) 2.2% 2.5% 2.8% 2.7% 3.1%
+03 (upper mid) 2.7% 3.0% 3.3% 3.1% 3.6%
+04 (upper aft) 2.9% 3.2% 3.4% 3.3% 3.8%
+05 (lower fwd) 1.9% 2.1% 2.3% 2.2% 2.6%
+06 (lower mid) 2.4% 2.6% 2.9% 2.7% 3.2%
+07 (lower aft) 2.6% 2.9% 3.1% 3.0% 3.5%
+08 (side upper) 2.8% 3.1% 3.3% 3.2% 3.7%
+09 (side lower) 2.5% 2.7% 2.9% 2.8% 3.3%
+10 (aft dorsal) 3.1% 3.4% 3.6% 3.5% 3.9%
+Maximum observed |delta_Cp| across the campaign: 3.9% (Station 10 at AoA 8 deg, M 0.25). All stations at all sweep
+points lie inside a 4% band. No station shows monotonic drift with Mach or angle of attack that would indicate a
+systematic solver deficiency at the ends of the envelope.
+5. Validated Envelope
+This validation applies only within the envelope: high-altitude, low-density (0.4 kg/m3 against 1.2 kg/m3 at sea level),
+non-reacting compressible aerodynamics over a fixed body. No combustion or radiation models were present or
+exercised. Extension to reacting flows, buoyancy-dominated flows, or ground-level (sea-level density) applications
+requires re-validation. Validated status attaches to a case within an envelope, not to a directory or a geometry.
+The envelope statement is normative for the disposition of this case. Its boundaries are:
+ Aerodynamic regime: high-altitude external aerodynamics; freestream density 0.4 kg/m3, not 1.2 kg/m3
+sea-level air.
+ Validated Mach range: 0.20–0.30 (the range covered by the DWA-WT-2022-Q4 wind-tunnel dataset and Table
+4.1 of this memo). The SOW Attachment A Cruise Envelope of Mach 0.60–0.85 is NOT covered by the validation
+data set; extension of validated status to the full contractual cruise Mach range requires additional wind-tunnel or
+flight-test data.
+ Physics compiled and exercised: compressible steady RANS; no combustion; no radiation; no conjugate heat
+transfer; no buoyancy source.
+ Body condition: fixed rigid body, adiabatic wall.
+
+quantity.
+Reference data: surface pressure coefficients from the 2022-Q4 wind-tunnel campaign; no thermal, no reacting
+--- PAGE 3 ---
+Any application outside all four boundaries above is outside the validated envelope. In particular, the case is not
+validated for ground-level applications, for reacting flow of any kind, for buoyancy-dominated flow, or for anything
+requiring a thermal or reacting reference beyond the pressure-coefficient dataset used here.
+6. Limitations
+The validated envelope stated in Section 5 does not transfer across regimes; any reuse of this case outside the
+Section 5 envelope requires re-validation per firm modeling standards.
+Additional limitations bearing on interpretation of this memo:
+1. Contractual cruise Mach range not covered. The DWA-WT-2022-Q4 wind-tunnel dataset used as reference
+here sits in the Mach 0.20–0.30 band; the SOW Attachment A Cruise Envelope of Mach 0.60–0.85 lies outside the
+validated range. Extension of the validated designation to the full contractual cruise Mach range requires additional
+wind-tunnel or flight-test data. 2. The comparison is against surface pressure coefficient only. Any downstream use
+that depends on quantities not measured in the reference campaign (e.g., surface heat flux, species distribution,
+radiant flux) is unsupported by this validation. 3. Wall functions were used. Cases whose acceptance depends on
+resolved near-wall thermal or laminar-transition behavior are outside scope and require an independent validation
+basis. 4. Steady RANS was used. Cases whose physics are inherently transient (e.g., separated wake unsteadiness
+at high alpha, puffing plumes) are outside scope. 5. The freestream density anchoring the envelope is 0.4 kg/m3. A
+change to 1.2 kg/m3 sea-level air is a change of physical regime, not a change of operating point, and voids the
+validated status. 6. Validated status attaches to this case in this envelope. It does not attach to the directory
+CFDME-2024-018/Case/, to the airframe geometry file, to the solver rhoSimpleFoam, or to any set of dictionaries
+copied out of this case into another project. Re-use across projects is a re-validation event, not a filing event.
+7. Reviewer Sign-Off
+Reviewed for technical adequacy, compliance with firm modeling standards, and completeness of the envelope
+statement.
+Reviewer: Marguerite Falk, PE — Technical Director & Reviewing Engineer, The CFD ME AZ PE #42798 Date:
+Reviewer notes: envelope statement in Section 5 and cross-reference in Section 6 are consistent with CFDME
+Modeling Standards §7 (validated status does not transfer across physical regimes). No open items.
+Stamp Block
+Prepared and stamped by:
+Gordon Selby, PE AZ Professional Engineer #48213 The CFD Mechanical Engineer, LLC (The CFD ME) 4820 E
+River Rd, Suite 220, Tucson, AZ 85718 Stamp scope: CFD analysis for the high-altitude, low-density, non-reacting
+compressible aerodynamics envelope described in Section 5 of this memo. Any use outside that envelope is outside
+the scope of this stamp.
+11/18/2024
+Date stamped: 11/15/2024

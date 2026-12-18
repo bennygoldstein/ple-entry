@@ -1,0 +1,35 @@
+--- SHEET Cover ---
+CFDME-2025-041 — Project Budget Tracker | 
+Project | CFDME-2025-041 Ocotillo WUI Wildfire, Phase 1
+Client | Ocotillo Additive Structures
+Governing SOW | CFDME-2025-041-SOW-01 (signed 10/08/2025)
+Fixed fee (Phase 1) | 84500
+Maintained by | Gordon Selby, PE
+Last updated | 10/09/2025
+See Budget, Change Orders, and Margin tabs. | 
+--- SHEET Budget ---
+Budget |  |  |  | 
+Category | Committed | Actual to Date | Remaining | Notes
+Phase 1 Fixed Fee (revenue) | 84500 | 33800 |  | Revenue line. $33,800 received (40% at signature). $50,700 to come. Milestones: 30% at LES setup, 30% at Phase 1 delivery.
+Internal engineer labor | 42000 | 18400 |  | Gordon 60 hrs @ $220, Renata 90 hrs @ $155, misc.
+Mulshi contract hours | 8680 | 2480 |  | 140 committed hours at $62/hour; Ananya + Sartaj + supporting. Actual: 40 hrs; remaining: 100 hrs.
+HPC/cloud burst | 6200 | 2100 |  | us-west-2 fine-grid runs; internal cluster for coarse/medium.
+Reviewer commission (Marguerite) | 4225 | 0 |  | 5% of fixed fee at delivery.
+Contingency | 8000 | 0 |  | 
+TOTAL cost commitments |  |  |  | Excludes revenue line (row 4).
+--- SHEET Change Orders ---
+Change Orders |  |  |  | 
+CO # | Request Date | Description | Amount | Status
+CO-001 | 10/09/2025 | Added post-processing animation of wildfire plume for client marketing use. | 2400 | Executed — approved by Trevor Buckhalter 10/09/2025
+CO-002 | 10/09/2025 | Mesh-refinement pass at wildfire matrix cases 240°/8 m/s and 270°/8 m/s. | 6750 | Executed — approved by Trevor Buckhalter 10/09/2025
+Totals |  |  |  | 
+Change-order amounts mirror the CFDME-2025-041 Change Order Log (Contracts folder). |  |  |  | 
+--- SHEET Margin ---
+Margin | 
+Line | Value
+Phase 1 fixed fee (revenue) | 
+TOTAL cost commitments | 
+Projected margin | 
+Projected margin (%) | 
+Commentary | 
+Margin is tight. Margin tightening as sprint cadence compresses — internal labor is trending toward the upper end of the committed envelope, and the reviewer commission and contingency lines remain fully unspent so any consumption in the remaining four weeks lands directly against the projected margin. Change-order revenue is excluded from the margin line above; it is tracked separately on the Change Orders sheet and rolls up to firm accounting rather than to Phase 1 project margin. | 

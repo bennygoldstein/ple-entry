@@ -1,0 +1,130 @@
+--- PAGE 1 ---
+THE CFD ME | Tucson, Arizona | Quota Remediation Procedure | rev 2 | Effective 07/01/2025 | Supersedes rev 1
+Quota Remediation Procedure | rev 2 | Effective 07/01/2025
+Joint authors: Marguerite Falk, PE (Technical Director and Reviewing Engineer) and Gordon Selby, PE (Owner and
+Principal Engineer)
+Applies to: all internal engineering staff of The CFD Mechanical Engineer, LLC (trade name: The CFD ME)
+1. Purpose
+This procedure defines the strict ladder to be followed when the firm's 
+triggers remediation for an internal engineer. It supersedes rev 1 in its entirety.
+The firm's position on quota-shortfall response is stated in the compensation policy and repeated here so that any
+operations lead, reviewing engineer, or owner who administers a ladder can read this document standalone: a
+shortfall in billed revenue is first a question about assignment, staffing, and the composition of the firm's book of
+business, and only after the full ladder has been worked does it become a question about the engineer's fit at the firm.
+The ladder set out in Section 3 is the sole response protocol. It is a strict ordered sequence — the rungs are
+numbered, and the numbering is normative, not descriptive.
+The purpose of this document is to remove discretion at the point of decision. When the compensation policy's
+monthly assessment routes a matter to remediation, the response is set: the operations lead opens the ladder at rung
+1, works it through a full assessment cycle, and escalates to the next rung only if that cycle does not resolve the
+shortfall. There is no branch, no substitution, and no first-response termination.
+2. Trigger
+The remediation ladder opens when the monthly quota-close assessment under Compensation Policy rev 3 §5
+records two consecutive months below the billing quota for the same internal engineer. The billing quota is
+$20,000/month per engineer, defined in Compensation Policy rev 3 §2.
+The trigger is mechanical. It is read from the billed-revenue-by-engineer sheet maintained in /Firm/HR/Billing/
+on the last business day of each calendar month. When the second consecutive below-quota month closes, the
+operations lead routes the matter to this procedure and the ladder opens at rung 1. No other input — verbal report,
+subjective assessment, client feedback, or peer complaint — opens the ladder.
+The trigger is quota-specific. This procedure addresses billed-revenue shortfalls only. Concerns about engineering
+quality, professional conduct, or fitness for duty are handled through separate channels and are not within the scope
+of the ladder set out below.
+3. Ladder
+The ladder has three rungs. Rungs are numbered in strict order and may not be skipped. Each rung must run for
+its full assessment cycle before the next rung is considered.
+Rung 1 — Reassignment to Physical-Test Contract Management
+The engineer is reassigned to manage physical-test contracts (e.g., ASTM E119 test coordination, wind-tunnel
+campaign management, third-party lab liaison). During this rung the engineer is measured on the validation
+schedule (on-time completion of test milestones, cleanliness of instrumentation and data hand-off, and report
+turnaround) rather than the $20,000/month billing quota.
+Assessment cycle: one full month.
+Rung 1 is opened by a staffing decision memo that identifies the engineer, cites the below-quota months of record,
+names the specific physical-test contract slot the engineer is being reassigned into (drawn from the Staffing and
+ the start date of the assessment cycle. The engineer's base compensation is
+unchanged during this rung. The billing quota does not apply while the engineer is in rung 1; billing performance
+during this cycle is not assessed.
+At the close of the one-month assessment cycle, the operations lead records the validation-schedule outcome — met
+or below — in the engineer's HR file. If the engineer meets the validation schedule for the cycle, the ladder closes and
+the engineer either continues in the physical-test contract slot or returns to standard engagement assignment, at the
+Compensation and Quota Policy rev 3
+Assignment Sheet), and states
+--- PAGE 2 ---
+owner's discretion. If the validation schedule is not met, the ladder advances to rung 2. Advancement requires a new
+staffing decision memo citing rung 2.
+Rung 2 — Technical Sales Rotation
+If rung 1 does not resolve after a full assessment cycle, the engineer is moved into a technical sales role with an
+annual booked-revenue target of 3× base salary. Base compensation remains unchanged during this rung.
+Assessment cycle: one calendar year.
+Rung 2 is opened by a staffing decision memo that identifies the engineer, cites the rung 1 outcome, names the
+technical sales slot (drawn from the Staffing and  the annual booked-revenue target
+expressed as 3× the engineer's current base salary, and states the start date of the twelve-month assessment cycle.
+During rung 2 the engineer is measured on booked revenue against the annual target; the $20,000/month billing
+quota does not apply, and validation-schedule metrics do not apply.
+At the close of the twelve-month cycle, the operations lead records the booked-revenue outcome in the engineer's
+HR file. If the annual target is met, the ladder closes and the engineer continues in the technical sales role or returns
+to standard engagement assignment, at the owner's discretion. If the annual target is not met, the ladder advances to
+rung 3. Advancement requires a new staffing decision memo citing rung 3.
+Rung 3 — Offboard
+If rung 2 does not resolve after a full year, the engineer is offboarded with standard severance and reference
+support.
+Rung 3 is opened by a staffing decision memo that identifies the engineer, cites the rung 2 outcome, states the
+offboard date, and confirms severance and reference-support terms per the firm's standard offboarding schedule.
+The memo is countersigned by the owner.
+4. Rules of the Ladder
+Rungs shall not be skipped. Each rung must run for a full cycle before the next is considered. Termination is not
+available as a first response to a quota shortfall. Generic Performance Improvement Plans are not used.
+The rules of the ladder are absolute:
+ Order. The rungs run in the order 1 → 2 → 3. Rung 2 may not be opened without a completed rung 1 cycle
+recorded in the HR file. Rung 3 may not be opened without a completed rung 2 cycle recorded in the HR file.
+ Full cycle. Rung 1 is one full month. Rung 2 is one full calendar year (twelve consecutive months from the start
+date named in the rung 2 memo). A rung is not "worked" until its full cycle has elapsed. Early advancement is
+prohibited.
+ No skipping. No rung may be omitted. There is no discretionary shortcut from rung 1 to rung 3, and no shortcut
+from the trigger directly to rung 2 or rung 3.
+ No first-response termination. Offboarding is available only at rung 3, and only after rungs 1 and 2 have each
+run to completion without resolution.
+ No generic PIP. The firm does not use generic Performance Improvement Plans for quota shortfalls. The ladder
+set out in Section 3 is the sole response. A PIP is not substituted for a rung, appended to a rung, or issued in
+parallel with the ladder.
+ Base compensation. Base salary is unchanged during rungs 1 and 2. The ladder does not adjust base
+compensation; it adjusts assignment and the metric against which the engineer is measured.
+These rules are set to remove the two failure modes the firm has determined it will not accept: skipping to termination
+without giving the engineer's assignment and staffing a fair chance to correct, and papering over an assignment or
+staffing problem with a generic improvement plan that shifts the burden onto the engineer.
+5. Records and Documentation
+Each rung is opened by a staffing decision memo authored by the operations lead and countersigned by the owner
+(Gordon Selby, PE) and, at rungs 1 and 2, by the Technical Director (Marguerite Falk, PE) in her administering
+capacity. The memo cites:
+Assignment Sheet), states
+--- PAGE 3 ---
+ The rung invoked (1, 2, or 3), by number.
+ The assessment cycle applicable to that rung (one month for rung 1; one calendar year for rung 2; not applicable
+at rung 3 — the memo states the offboard date instead).
+ The confirmed staffing slot for the engineer at rungs 1 and 2, drawn from and cross-referenced to the Staffing and
+ (/Firm/Ops/CFDME_staffing_assignments.xlsx). The memo states the
+specific validation-schedule slot for rung 1 or the specific technical sales slot for rung 2.
+ The below-quota months of record that triggered the ladder (for the rung 1 memo), or the prior-rung outcome (for
+the rung 2 and rung 3 memos).
+ The start date of the assessment cycle.
+Staffing decision memos are retained in the engineer's HR file at /Firm/HR/ for the retention period stated in the
+compensation policy. At the close of each rung's assessment cycle, the operations lead records the outcome — met
+or below — in the same file, alongside the memo that opened the rung. When a ladder closes at any rung, the closure
+is recorded in the HR file.
+Access to remediation ladder records is limited to the owner, the operations lead, the engineer for that engineer's own
+records, and the Technical Director in her capacity administering a ladder.
+6. Related
+ Compensation and Quota Policy rev 3 — /Firm/HR/CFDME_Compensation_Quota_Policy_rev3.pdf
+ the $20,000/month billing quota, the monthly quota-close assessment, and the
+two-consecutive-months-below trigger that opens this procedure. States the firm's position that generic
+Performance Improvement Plans are not used and that termination is never the first response to a quota shortfall.
+ Staffing and Assignment Sheet — /Firm/Ops/CFDME_staffing_assignments.xlsx
+engineering roster showing current assignments, open positions, and validation-schedule slots. Source for the
+specific rung 1 physical-test contract slot and the specific rung 2 technical sales slot named in each staffing
+decision memo.
+Signed:
+/s/ Marguerite Falk, PE Marguerite Falk, PE Technical Director and Reviewing Engineer The CFD ME, LLC AZ PE
+#42798
+/s/ Gordon Selby, PE Gordon Selby, PE Owner and Principal Engineer The CFD ME, LLC AZ PE #48213
+Effective: 07/01/2025
+. Master
+Assignment Sheet
+Defines

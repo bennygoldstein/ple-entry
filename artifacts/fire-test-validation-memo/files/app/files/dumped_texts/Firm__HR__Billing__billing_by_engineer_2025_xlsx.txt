@@ -1,0 +1,52 @@
+--- SHEET Monthly Billing ---
+CFD ME, LLC — Monthly Billing by Engineer, 2025 |  |  |  |  |  |  |  |  |  |  | 
+Tucson, Arizona. Calendar-year record of billed revenue by engineer by month. |  |  |  |  |  |  |  |  |  |  | 
+Engineer | Role | Jan 2025 | Feb 2025 | Mar 2025 | Apr 2025 | May 2025 | Jun 2025 | Jul 2025 | Aug 2025 | Sep 2025 | Quota
+Nadia Okoro | Senior CFD Engineer | 21200 | 22800 | 19850 | 23400 | 20600 | 21100 | 22300 | 13450 | 15900 | 20000
+Renata Ellsworth | CFD Engineer | 18900 | 19800 | 20400 | 22100 | 21800 | 20900 | 21600 | 22400 | 23100 | 20000
+Curtis Ohanlon | CFD Engineer | 20800 | 21900 | 22300 | 21000 | 22600 | 20700 | 21800 | 23200 | 24400 | 20000
+Priyanka Vaidya | CFD Engineer | 19400 | 20200 | 21700 | 22900 | 20800 | 21400 | 22000 | 22900 | 23600 | 20000
+Column notes: |  |  |  |  |  |  |  |  |  |  | 
+• Values are billed revenue in U.S. dollars, rounded to the nearest fifty dollars, drawn from the monthly close of the engagement-rate multiplied by logged billable hours per the Compensation and Quota Policy rev 3, Section 3. |  |  |  |  |  |  |  |  |  |  | 
+• The Quota column restates the firm-wide monthly billing quota of $20,000 per internal engineer for reference at the row level. |  |  |  |  |  |  |  |  |  |  | 
+• Only internal W-2 engineering staff in remote CFD engineer or senior CFD engineer roles are shown on this sheet. The owner/principal engineer and the technical director/reviewing engineer are tracked on separate internal sheets outside this workbook. |  |  |  |  |  |  |  |  |  |  | 
+--- SHEET Quota Status ---
+Quota Status — January through September 2025 |  |  |  |  |  |  |  |  |  | 
+Assessment period: monthly close, January 2025 through September 2025. Assessment is a mechanical read of Sheet 1 against the $20,000/month quota per Compensation and Quota Policy rev 3, Section 5. Each engineer is marked "met" or "below" for the closed month. |  |  |  |  |  |  |  |  |  | 
+Month-by-month assessment |  |  |  |  |  |  |  |  |  | 
+Engineer | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | 
+Nadia Okoro |  |  |  |  |  |  |  |  |  | 
+Renata Ellsworth |  |  |  |  |  |  |  |  |  | 
+Curtis Ohanlon |  |  |  |  |  |  |  |  |  | 
+Priyanka Vaidya |  |  |  |  |  |  |  |  |  | 
+August–September 2025 close (current assessment window) |  |  |  |  |  |  |  |  |  | 
+Engineer | Aug 2025 billed | Aug 2025 status | Sep 2025 billed | Sep 2025 status | Two-consecutive-month flag |  |  |  |  | 
+Nadia Okoro |  |  |  |  |  |  |  |  |  | 
+Renata Ellsworth |  |  |  |  |  |  |  |  |  | 
+Curtis Ohanlon |  |  |  |  |  |  |  |  |  | 
+Priyanka Vaidya |  |  |  |  |  |  |  |  |  | 
+Notes on the current assessment |  |  |  |  |  |  |  |  |  | 
+• Nadia Okoro's Aug 2025 close of $13,450 and Sep 2025 close of $15,900 are both marked below quota. The two months are consecutive. Per Compensation and Quota Policy rev 3 §5, two consecutive months below quota route the matter to the Quota Remediation Procedure rev 2 for opening of the remediation ladder. The assessment output on this sheet is the mechanical met/below read; the remediation ladder itself is recorded separately per §5 and §8 of the policy. |  |  |  |  |  |  |  |  |  | 
+• Curtis Ohanlon and Priyanka Vaidya are met in both Aug 2025 and Sep 2025 and are not flagged. |  |  |  |  |  |  |  |  |  | 
+• Renata Ellsworth is met in both Aug 2025 and Sep 2025 and is not flagged. Her Jan and Feb 2025 months were both below quota and are themselves consecutive, but the automatic two-consecutive-month remediation trigger is a Compensation and Quota Policy rev 3 provision, effective 07/01/2025; those two months predate the rule’s effective date and are not evaluated under it. |  |  |  |  |  |  |  |  |  | 
+• Priyanka Vaidya's Jan 2025 below-quota month reflects her ramp period following her 2024-09-16 start date; it is not consecutive with any subsequent below-quota month. |  |  |  |  |  |  |  |  |  | 
+• Nadia Okoro's Mar 2025 below-quota month is an isolated close and is not consecutive with any adjacent below-quota month. |  |  |  |  |  |  |  |  |  | 
+--- SHEET Notes ---
+Workbook Notes | 
+Records maintained by firm operations. | 
+Quota assessment per Compensation Policy rev 3 §5. | 
+Item | Detail
+Source policy | /Firm/HR/CFDME_Compensation_Quota_Policy_rev3.pdf (Compensation and Quota Policy rev 3, effective 07/01/2025).
+Assessment cadence | Last business day of each calendar month.
+Monthly quota per internal engineer | $20,000. Applies to every W-2 engineering role in scope of the policy.
+Billable-work definition | Engineer-hours logged against a signed and current client engagement at the billing rate for that engagement, per Compensation Policy rev 3 §3. Internal training, firm-standards work, administrative work, and business-development work are excluded from billable hours unless a specific internal charge code has been designated in writing by the owner.
+Two-consecutive-month rule | Per Compensation Policy rev 3 §5, two consecutive months below the $20,000 quota route the matter to the Quota Remediation Procedure rev 2. A generic Performance Improvement Plan is not the response, per §6.
+Cross-references | Quota Remediation Procedure rev 2 at /Firm/HR/CFDME_Remediation_Procedure_rev2.pdf. Staffing and Assignment Sheet at /Firm/Ops/CFDME_staffing_assignments.xlsx.
+Roles shown | Only remote CFD engineer and senior CFD engineer positions. The four rows on Sheet 1 (Nadia Okoro, Renata Ellsworth, Curtis Ohanlon, Priyanka Vaidya) constitute the complete remote CFD engineering roster for calendar year 2025 as of the September close.
+Rounding | Monthly values are rounded to the nearest $50 at close. Prior-year archives use the same convention.
+Access | Limited per Compensation Policy rev 3 §8 to the owner, the operations lead, the individual engineer for that engineer's own records, and the Technical Director in the capacity described in that section.
+Change log | 
+Date | Entry
+2025-01-31 | Sheet initialized for calendar year 2025.
+2025-08-29 | Aug 2025 close entered.
+2025-09-30 | Sep 2025 close entered; Sheet 2 two-consecutive-month flag recomputed.

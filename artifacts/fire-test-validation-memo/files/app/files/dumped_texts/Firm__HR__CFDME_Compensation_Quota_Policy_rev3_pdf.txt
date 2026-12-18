@@ -1,0 +1,103 @@
+--- PAGE 1 ---
+THE CFD ME | Tucson, Arizona | Compensation and Quota Policy | rev 3 | Effective 07/01/2025 | Applies to: all internal engineering
+ staff
+1. Purpose and Scope
+This policy states the compensation structure, monthly billing quota, and quota-performance assessment procedure
+that apply to every internal engineering position at The CFD ME, LLC. It supersedes rev 2 in its entirety.
+The scope covers every W-2 engineering role — owner and principal engineer, technical director and reviewing
+engineer, senior CFD engineer, and CFD engineer — whether resident in the Tucson office or working remotely. It
+does not apply to contracted outside labor engaged under separate work orders, nor to non-engineering
+administrative staff.
+The policy is one of three internal-HR documents that jointly govern engineering-side quota, remediation, and
+staffing. It is designed to be read alongside the Quota Remediation Procedure rev 2 and the Staffing and Assignment
+Sheet.
+2. Billing Quota
+Each internal engineer carries a monthly billing quota of $20,000/month. Billable work is defined as engineer-hours
+logged against a signed and current client engagement, at the billing rate for that engagement.
+The quota is a floor, not a target ceiling. It is set at a level the firm has confirmed to be achievable given normal
+workload allocation and the firm's active book of business, and is unchanged from the level in effect since the firm
+staffed up beyond a single-owner configuration.
+3. Definitions of Billable Work
+Billable work is engineer-hours logged against an external client engagement where all of the following conditions are
+met:
+  The engagement is under a signed statement of work, master services agreement, or task order in force at the
+time the hour is logged.
+ The engagement is current — not closed, not suspended for non-payment, and not out of scope of any active task
+order.
+ The hour is charged at the billing rate designated for that engagement in the governing contract.
+The following categories of work are explicitly not billable and do not count toward the quota:
+  Internal training, including internal seminars, reading time on external standards, and mentoring or onboarding of
+other firm engineers.
+ Firm standards work, including drafting, revising, and reviewing internal modeling standards, QA procedures, and
+standard operating procedures.
+ Administrative work, including timesheet entry, expense reporting, procurement, and internal record-keeping.
+ Marketing and business development, including proposal preparation, prospect calls, conference attendance, and
+outreach.
+The above categories may be excluded from the non-billable list on a case-by-case basis when a specific internal
+charge code has been designated for a defined initiative and communicated in writing by the owner. Absent such
+designation, they are non-billable.
+4. Compensation Structure
+Compensation for internal engineering staff has two components:
+  Base salary. Set by role and by written offer letter or subsequent written adjustment. Paid semi-monthly. The
+base salary is not tied to individual billed revenue.
+ Firm-wide profit share. Distributed on a firm-wide basis according to the profit-share schedule maintained by the
+owner. All internal engineers who are employed at the close of the applicable distribution period participate. The
+profit-share pool is a function of firm profitability, not of any individual engineer's billed revenue.
+
+--- PAGE 2 ---
+There are no individual commissions for internal engineers other than the reviewer commission for Marguerite Falk,
+PE, described in her role letter and cross-referenced in Section 7. No individual engineer receives a percentage of the
+revenue they personally bill.
+The firm has deliberately declined to compensate engineers on personal-billing commission. Commission structures
+introduce incentive tension between billable-work volume and engineering-work quality, which the firm has
+determined it will not accept on the technical side of the practice.
+5. Quota Performance Assessment
+Quota performance is assessed monthly at close (last business day of each calendar month) by the operations lead
+against the billing records in Firm/HR/Billing/. Two consecutive months below quota trigger the Quota Remediation
+Procedure (rev 2 or current).
+The operations lead's assessment reads the billed-revenue-by-engineer sheet as of the close of the calendar month,
+compares each engineer's billed revenue for that month against the $20,000/month quota, and marks each engineer
+as met or below for that month. The assessment is a mechanical read of the billing record. It is not a subjective
+judgment about the engineer's work.
+When an engineer is marked below for two consecutive months, the assessment routes the matter to the Quota
+Remediation Procedure for opening of the remediation ladder. No other assessment output — verbal, written, or
+otherwise — is used to initiate a response to a quota shortfall.
+6. Remediation Procedure
+The Quota Remediation Procedure establishes the sole firm response to consecutive quota shortfalls; consult that
+document for the applicable ladder. Rung ordering is strict and rungs may not be skipped.
+7. Reviewer Compensation Note
+Marguerite Falk, PE serves as the firm's Technical Director and Reviewing Engineer and is compensated in part on
+commission as a declared incentive under the terms of her role letter. The declared incentive tension between the
+commissioned component of her compensation and her role as mandatory review gate on stamped deliverables is
+managed through the stamp boundary: Gordon Selby, PE stamps CFD thermal analysis only; fire-resistance ratings
+are certified separately by others (Ironwood Fire Protection Engineering). The stamp boundary is stated on every
+CFD thermal deliverable that leaves the firm.
+The reviewer-commission arrangement is limited to Marguerite Falk's role and is not extended to other internal
+engineers. No other internal engineer receives a commissioned component of compensation.
+The billing quota, monthly assessment, and remediation triggers are governed per Section 5 above.
+8. Records
+The following records are maintained in support of this policy:
+  Engineer billing records by month. File: /Firm/HR/Billing/billing_by_engineer_2025.xlsx (current
+calendar year) and prior-year archives in the same directory. Maintained by the operations lead. Records billed
+revenue by engineer by month.
+ Monthly quota-close assessments. Recorded by the operations lead on the last business day of each calendar
+month; retained in the HR file for the engineer.
+ Remediation ladder records. When a remediation ladder is opened, the record of each rung's action, cycle
+duration, and outcome is maintained per the Quota Remediation Procedure rev 2.
+ Role letters and compensation adjustments. Retained in each engineer's HR file.
+Records are retained for the duration required by applicable law and by firm policy, whichever is longer. Access is
+limited to the owner, the operations lead, the individual engineer for that engineer's own records, and Marguerite Falk
+in her capacity as Technical Director for records relevant to a remediation ladder she is administering.
+9. Related Documents
+  Quota Remediation Procedure rev 2. File: /Firm/HR/CFDME_Remediation_Procedure_rev2.pdf. States
+the firm response to consecutive quota shortfalls.
+
+--- PAGE 3 ---
+ Staffing and Assignment Sheet. File: /Firm/Ops/CFDME_staffing_assignments.xlsx. Master
+engineering roster showing current assignments, open positions, and validation-schedule slots. Used as the
+source for rung 1 reassignment slots.
+Any staffing action arising from a quota shortfall is governed by the Quota Remediation Procedure cited above.
+Signed:
+_/s/ Gordon Selby, PE_
+Gordon Selby, PE Owner and Principal Engineer The CFD ME, LLC AZ PE #48213
+Effective: 07/01/2025

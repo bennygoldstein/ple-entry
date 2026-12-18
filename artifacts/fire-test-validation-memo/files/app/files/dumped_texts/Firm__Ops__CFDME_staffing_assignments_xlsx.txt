@@ -1,0 +1,17 @@
+--- SHEET Roster ---
+CFDME Staffing & Assignments |  |  |  |  | 
+Workbook of record. Maintained by Gordon Selby, PE. Firm-internal. |  |  |  |  | 
+Name | Role | Location | Start Date | AZ PE # | Current Assignment(s)
+Gordon Selby, PE | Owner & Principal Engineer | Tucson AZ (in-office) | 05/16/2005 | 48213 | Ocotillo Phase 1 (lead); firm operations
+Marguerite Falk, PE | Technical Director & Reviewing Engineer | Tucson AZ (in-office) | 01/09/2023 | 42798 | Peer-review queue (CFDME-2025-039, -040, -041); standards custodian
+Nadia Okoro | Senior CFD Engineer (remote) | Remote (Denver, CO) | 04/07/2023 | (n/a) | Copperline CFDME-2025-033 batch coordination — reassignment pending
+Renata Ellsworth | CFD Engineer (remote) | Remote (Austin, TX) | 02/12/2024 | (n/a) | Ocotillo Phase 1 — meshing, verification, interim windload rollup
+Curtis Ohanlon | CFD Engineer (remote) | Remote (Portland, OR) | 06/03/2023 | (n/a) | Small Copperline addendum CFDME-2025-039
+Priyanka Vaidya | CFD Engineer (remote) | Remote (Boston, MA) | 09/16/2024 | (n/a) | Dry Wash-adjacent rerun CFDME-2025-040
+--- SHEET Open Slots ---
+Open Slots |  |  |  | 
+Slot | Function | Assessment Basis | Window | Confirmed?
+Physical-Test Contract Manager — Red Butte Confirmatory Window | Manage 10/27/2025 Red Butte confirmatory ASTM E119 test for Ocotillo Phase 1 wildfire assembly | Validation schedule (test milestones, hand-off cleanliness, report turnaround) | Assessment cycle: 10/13/2025 through 11/13/2025 | Open — can be staffed
+--- SHEET Notes ---
+Notes |  |  |  | 
+Master roster of record. Physical-Test Contract Manager slot is available for Rung 1 remediation assignment per Quota Remediation Procedure rev 2. |  |  |  | 

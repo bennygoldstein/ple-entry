@@ -1,0 +1,89 @@
+--- PAGE 1 ---
+Copperline Mechanical Contractors | Task Order TO-004 under Master Services Agreement dated 06/03/2025
+Task Order No.: TO-004 Task Order Date: 08/14/2025 Master Services Agreement: CPL-MSA-2025-014 dated
+06/03/2025 Copperline Project Reference: CFDME-2025-033 — Copperline Municipal HVAC Pricing Basis:
+Not-to-exceed hourly, at the Section 11 rate schedule of the MSA
+1. Governing Agreement
+This Task Order is issued under and governed by the Copperline Master Services Agreement dated 06/03/2025.
+Every term and condition of the MSA — including without limitation all compliance, performance, and
+professional-standards provisions of the MSA — applies to this Task Order and to any subcontract at any tier issued
+under it. Governing conditions are not restated herein.
+Capitalized terms used and not otherwise defined in this Task Order have the meanings given to them in the MSA. In
+the event of any conflict between this Task Order and the MSA, the MSA governs except with respect to the
+schedule, price, technical scope, and named Deliverables set forth below, which control as to this Task Order only, all
+subject to MSA Section 2.4.
+2. Scope
+Contractor shall perform Batch 4 of the CFD analysis engagement under project CFDME-2025-033 (Copperline
+Municipal HVAC). Batch 4 comprises the thermal-comfort scenario matrix consisting of sixteen (16) scenarios drawn
+ Four (4) occupancy load cases (design occupancy, 75%, 50%, and unoccupied);
+ Two (2) outdoor-condition envelopes (summer design day and winter design day, as previously defined for the
+engagement);
+ Two (2) supply-air setpoint cases (nominal and reduced-setpoint sensitivity).
+Each scenario shall be run on the case setup of record for the engagement (buoyantSimpleFoam, steady, k-epsilon,
+interior building airflow) with the boundary conditions and mesh archived under the project case directory. No change
+to the validated case envelope is authorized under this Task Order; any change to solver, mesh, or boundary
+conditions shall be handled as a change request under MSA Section 2.6.
+Post-processing shall be executed using the standard rollup templates already in use on this engagement
+(occupied-zone PMV/PPD tabulation, draft-risk, air-change effectiveness, and vertical stratification per the templates
+archive described in Section 5.
+3. Committed Delivery
+Committed Deliverable due date: 10/17/2025.
+This date is a milestone subject to MSA Section 9 (Schedule Remedies), and the Schedule Remedy Fee of MSA
+Section 9.3 applies to this Task Order. Interim status shall be reported to Copperline's Authorized Representative on
+a weekly cadence beginning the week of 08/18/2025.
+4. Not-to-Exceed Hours
+Contractor's performance under this Task Order shall not exceed 320 hours of Contractor labor, billed against the
+hourly rates set forth in Section 11 of the MSA (the "MSA §11 rate schedule") in effect on the Task Order Date. The
+320-hour ceiling is inclusive of engineering, meshing, solver execution supervision, post-processing, peer review, and
+report assembly, and is exclusive only of pass-through cloud-burst charges billed at cost under MSA Section 11.6, if
+any are authorized in writing.
+Contractor shall not perform, and Copperline shall not be obligated to pay for, work in excess of the 320-hour ceiling
+unless the ceiling is increased by a written amendment executed by Authorized Representatives of both Parties in
+accordance with MSA Section 4.2.
+Reimbursable expenses, if any, shall be handled in accordance with MSA Section 11.5 and are separate from the
+320-hour ceiling.
+from the occupancy, outdoor-condition, and setpoint permutations enumerated below:
+already established for this engagement). Deliverables shall be assembled as a single bound report accompanied by the case
+--- PAGE 2 ---
+5. Deliverables
+Contractor shall furnish to Copperline the following Deliverables on or before the Committed Delivery date:
+1. Batch 4 bound report (PDF, single volume), containing: 1.1. Executive summary and scenario index; 1.2. Case
+setup summary and confirmation that the run batch was executed within the validated envelope of record; 1.3.
+Per-scenario results tables for each of the sixteen (16) scenarios (PMV/PPD, draft risk, vertical stratification,
+air-change effectiveness) generated from the standard rollup templates; 1.4. Comparative rollup across the sixteen
+scenarios; 1.5. Verification and peer-review record consistent with MSA Section 5.4; 1.6. Signed cover page under
+the Contractor's stamp boundary (CFD thermal analysis only).
+2. Case archive (compressed archive), containing, for each of the sixteen scenarios: the case directory (system,
+constant, and time directories through the reported convergence step), a copy of the run log, the post-processing
+scripts used against the standard rollup templates, and a manifest file cross-referencing each scenario ID to its case
+directory and to the corresponding rollup entry in the bound report.
+3. Scenario index (CSV, cross-boundary format per MSA Section 6.5), listing each scenario ID, the occupancy load
+case, outdoor condition, setpoint case, run date, wall-clock time, and reviewer.
+6. Acceptance Criteria
+The Deliverables shall be deemed conforming, and shall be subject to acceptance under MSA Section 5.6, when
+each of the following is satisfied:
+(a) The bound report includes results for all sixteen (16) scenarios, tabulated from the standard rollup templates
+without ad-hoc reformatting;
+(b) The case archive contains a matching case directory for each scenario in the report and the scenario index
+resolves each scenario ID uniquely to a case directory;
+(c) The case setup summary in Section 1.2 of the bound report confirms that all sixteen scenarios were executed
+within the validated envelope of the engagement's case of record, and any scenario that departed from the envelope
+during execution is called out and treated in accordance with MSA Section 2.6;
+(d) The peer-review record required by MSA Section 5.4 accompanies the bound report and is signed by a qualified
+reviewing engineer other than the responsible engineer of record;
+(e) Every numeric value carried in the report carries its unit, and every reported field value is sanity-checked against
+the governing boundary conditions consistent with the Contractor's units procedure;
+(f) The Deliverables are furnished in the formats specified in Section 5, with cross-boundary tabular data furnished in
+CSV or TXT consistent with MSA Section 6.5.
+Non-conformance shall be handled in accordance with MSA Section 5.6.
+7. Signatures
+The Parties, by their duly Authorized Representatives, execute this Task Order as of 08/14/2025.
+COPPERLINE MECHANICAL CONTRACTORS
+By: /s/ Harriet Osei ____________________________ Name: Harriet Osei Title: Facilities Engineer Date:
+08/14/2025 Email: hosei@copperlinemech.com Authorized Representative for Task Orders under
+CPL-MSA-2025-014
+THE CFD MECHANICAL ENGINEER, LLC (d/b/a The CFD ME)
+Countersigned by: /s/ Gordon Selby ____________________________ Name: Gordon Selby, PE Title: Owner &
+Principal Engineer (AZ PE #48213) Date: 08/14/2025 Email: gselby@thecfdme.com Authorized Representative for
+Task Orders under CPL-MSA-2025-014
+End of Task Order TO-004 — issued under Copperline MSA CPL-MSA-2025-014 dated 06/03/2025.

@@ -1,0 +1,29 @@
+--- SHEET Schedule ---
+CFDME-2025-033 — Copperline Municipal HVAC — Project Schedule |  |  |  |  |  | 
+Project: | CFDME-2025-033 Copperline Municipal HVAC |  |  |  |  | 
+Client: | Copperline Mechanical Contractors |  |  |  |  | 
+Governing instrument: | Copperline MSA (executed) / TO-004 (executed 08/14/2025) |  |  |  |  | 
+Maintained by: | Gordon Selby, PE |  |  |  |  | 
+File: | CFDME-2025-033_schedule.xlsx |  |  |  |  | 
+Last updated: | 10/09/2025 |  |  |  |  | 
+Batch | Description | Status | Committed Delivery | Est. Engineer Hours | Slip (days) | Assigned To
+1 | Kickoff / site survey CFD | COMPLETE | 07/28/2025 | 60 | 0 | Nadia Okoro
+2 | HVAC baseline runs | COMPLETE | 08/22/2025 | 80 | 0 | Nadia Okoro
+3 | Occupancy scenarios | COMPLETE | 09/26/2025 | 90 | 0 | Nadia Okoro
+4 | Thermal-comfort scenario matrix | IN PROGRESS | 10/17/2025 | 90 (remaining vs. ~55 hrs available in window) | 8 (projected) | UNASSIGNED (Nadia reassigned to Ocotillo prep)
+5 | Final rollup | PLANNED | 10/31/2025 | 40 | 0 | Nadia Okoro
+--- SHEET Notes ---
+Notes | 
+Batch 4 capacity note (10/09/2025, GS): | 
+Batch 4 (thermal-comfort scenario matrix) needs ~90 engineer-hours against 55 hours available in the window to committed delivery on 10/17/2025. Nadia Okoro reassigned onto Ocotillo Phase 1 prep effective 10/08/2025; Batch 4 is presently unassigned. Projected slip against the committed date is 8 days if no action is taken. | 
+Options on the table: | 
+(a) | Internal reallocation from other projects — pull hours from Curtis Ohanlon and/or Priyanka Vaidya (both met quota Aug/Sep).
+(b) | Cloud burst on U.S. infrastructure — us-west-2 (Oregon) or us-east-2 (Ohio); see the Q3 HPC cluster job accounting export for current utilization on the internal `borrego` cluster and available burst headroom.
+(c) | Formal schedule conversation with Harriet Osei (Copperline Facilities Engineering) — request a written slip to the committed 10/17/2025 date under MSA Section 9 (Schedule remedies).
+(d) | Route batch to Mulshi Simulation Labs at $62/hr — see WO draft (Firm/Ops/Mulshi/WO_draft_CPL_batch4.docx) for estimated hours and cost.
+Cross-references: | 
+the Copperline task order TO-004 - run batch 4 | Copperline task order TO-004 (run batch 4), issued 08/14/2025, NTE 320 hours, governs the currently-in-progress scope.
+the HPC cluster job accounting export | HPC cluster job accounting export, 2025 Q3, for burst capacity assessment.
+the Copperline Master Services Agreement | Copperline MSA — governs schedule remedies, rate schedule, and other commercial terms for this engagement.
+the Copperline engagement confirmation email | Engagement confirmation email from Harriet Osei (08/12/2025) — correspondence preceding TO-004.
+Decision owner: GS. Pending resolution before COB 10/13/2025 to preserve room to recover the 10/17/2025 committed date via option (a) or (b). | 
