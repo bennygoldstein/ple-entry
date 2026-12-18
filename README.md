@@ -1,71 +1,50 @@
-# agy-gemini: Antigravity CLI on Gemini 3.8 Flash
+# agy-rules-clerk: a rules clerk and an answer factory around Antigravity on Gemini 3.8 Flash
 
-Runs [Antigravity CLI](https://antigravity.google/docs/cli/overview) (`agy`)
-headless as a harness using the Google-sponsored `google-cloud/gemini-3.8-flash`
-model.
+Entry for *Google - Agent Harness on Physical-Engineering's Last Exam* (Kaggle). Model: `google-cloud/gemini-3.8-flash`.
+Built on Google's `agy-gemini` sample (Antigravity CLI `agy`, task container exposed through MCP); our changes are in
+`serve.py`.
 
 ## How it works
 
-For each task, `serve.py` spawns an `agy -p` subprocess inside the serve
-container. Because `agy`'s built-in file and shell tools would operate on the
-serve container rather than the task container, `serve.py` disables built-in
-tools (`tools: []`) and exposes the task container via MCP instead.
+Each task runs as up to three passes of `agy`, all in the same task container:
 
-A lightweight stdio MCP server in `task_mcp.py` provides `shell`, `read_file`,
-`write_file`, and `edit_file` tools backed by the task container via
-`taskbridge.Relay` (`read_file` returns image files as native MCP image blocks
-so Gemini can inspect engineering drawings directly). Any task-provided MCP
-servers (email, documents, CAD, etc.) are also proxied into the task container
-through `Relay.mcp_url`. Every MCP server is registered with `"eager": true` in
-`mcp_config.json`, and `serve.py` pre-fetches each server's tool list before
-launching `agy` so the model sees all tool schemas immediately.
+1. **Rules clerk** (fresh conversation). Reads every project document page by page (notes, appendices, title blocks,
+   RFIs, addenda, the brief) and writes `/tmp/rules.csv`: one row per clause that limits, requires, forbids or defines an
+   input, with document id, clause, value, unit, and whether it is superseded. It designs nothing.
+2. **Main pass** (fresh conversation). The brief plus a note pointing at `/tmp/rules.csv`. The prompt asks for an
+   *answer factory*: one script, `build_deliverables.py`, holds every input and calculation and writes every
+   deliverable; a first version (v0) is handed in early at the exact absolute path the brief names and then improved;
+   an output budget keeps tool output short (no whole-file dumps); a close-out step opens each deliverable and checks
+   every hard limit.
+3. **Reconcile** (same conversation as the main pass, only while the task has cost less than `AGY_PASS_DOLLARS`).
+   Compares any requirements register the task asks for, row by row, with `/tmp/rules.csv`, adds missing governing
+   rows, removes rows not found in the source, re-checks the design against each added rule and rebuilds the
+   deliverables.
 
-`agy` reads `GEMINI_API_KEY` and `GOOGLE_GEMINI_BASE_URL`, which the evaluator
-sets automatically for Gemini models (`modelProvider: "gemini"`). The final text
-response from `--output-format stream-json` becomes `final_message` (or the last
-streamed text block if the task times out first). If `agy` stalls with no output
-for 40 minutes, loses its connection before producing an answer, or hits a rate
-limit (waiting `60s * attempt`), `serve.py` resumes the conversation with
-`--conversation` for up to 4 total attempts.
+`serve.py` keeps Google's resume logic (stalls, dropped connections, rate limits; up to 8 runs) and counts the
+token cost of every run for the money gate.
 
 | File | Purpose |
 |---|---|
-| `submission.yaml` | Model declaration, build script, and server startup command |
-| `install.sh` | Downloads the pinned `agy` 1.4.10 binary (with SHA-512 verification) and creates the Python venv |
-| `serve.py` | Sets up an isolated `agy` home and MCP config per task, runs `agy`, and returns its output |
-| `task_mcp.py` | Stdio MCP server exposing `shell`, `read_file`, `write_file`, and `edit_file` in the task container |
-| `taskbridge.py` | Serve protocol and local HTTP relay (shared across Python samples) |
+| `submission.yaml` | Model, build script, server command, pass settings (`AGY_EFFORT=low`, `AGY_PASSES=clerk`, `AGY_PASS_DOLLARS=4.8`) |
+| `install.sh` | Downloads the pinned `agy` binary (SHA-512 checked) and creates the Python venv |
+| `serve.py` | Per-task `agy` home and MCP config, the three passes, money gate, resume |
+| `harness.py` | Same entry point as `serve.py` |
+| `task_mcp.py` | Stdio MCP server: `shell`, `read_file`, `write_file`, `edit_file` in the task container |
+| `taskbridge.py` | Serve protocol and relay (Google's shared sample code) |
+| `artifacts/` | Dev-set artifacts exported by `eval/run.py` |
 
-## Configuration
+## Dev-set run
 
-Set `AGY_EFFORT` under `env:` in `submission.yaml` to control reasoning effort:
-`low`, `medium`, or `high` (the default, Gemini's highest), for the models in
-`agy`'s own list; a custom model (`-byom`) gets `agy`'s dynamic thinking budget
-instead. Because `agy` uses
-the native Gemini API, this sample only works with Gemini models.
+All 29 dev tasks were run with `eval/run.py` on rented CPU machines, model calls through Vertex AI on the
+author's own Google Cloud project. **Judge:** rubric tasks were graded with **Gemini 3.8 Flash** as the judge
+(`JUDGE_MODEL` routed to Flash), not Claude Opus 5.5, because the project had no access to the official judge;
+organizers re-score `artifacts/` with the official judge. Tasks hit by infrastructure faults (an expired access
+token, a per-machine spending cap) were re-run as single tasks with the same harness and `kit artifacts --from`.
 
-You can switch `model_api` to `google-cloud/gemini-4-argon` or
-`google-cloud/gemini-3.1-pro-preview`, or, for a local run only, to
-`gemini/<model>` with your own `GEMINI_API_KEY` in your environment or
-`--env-file`:
+Local dev score: about 0.17 mean over the 29 tasks (28 with usable artifacts).
 
-- **Built-in `agy` models** (Gemini 4 Argon, Gemini 3.8, 3.7, and 3.6 Flash, and
-  Gemini 3.1 Pro): `serve.py` strips `-preview` and appends the effort level
-  (for example, `gemini-3.1-pro-high`; note that Gemini 3.1 Pro only supports
-  `low` and `high`), and `agy` uses its built-in context compaction threshold.
-  You can also set `AGY_MODEL` under `env:` to pass a specific `agy models`
-  identifier directly.
-- **Other Gemini models**: `serve.py` registers `<model>-byom` in
-  `settings.json` (`customModelsConfig`) with an explicit context budget so
-  `agy` compacts the conversation before hitting the context limit (`agy`
-  triggers compaction roughly 70,000 tokens below the configured budget, which
-  `serve.py` sets to `max(W - 70000, W / 2 + 70000)` for `AGY_CONTEXT_WINDOW`
-  `W`, default `1048576`).
+## License
 
-## Notes
-
-- On startup, `agy` requests a short conversation title from a lightweight model; if the endpoint does not serve that auxiliary model, the title request fails harmlessly and the task continues.
-- `serve.py` turns off `agy`'s telemetry in `settings.json` and its updates
-  with `AGY_CLI_DISABLE_AUTO_UPDATE=true`; the egress proxy blocks any other
-  startup request (feature flags) without affecting execution.
-- Each concurrent session uses ~300–400 MB of RAM. On tasks with large MCP catalogs, eager tool schemas add to each prompt (e.g., 264 tools add ~75k input tokens).
+Apache-2.0 (see `LICENSE`). `taskbridge.py`, `task_mcp.py` and most of `serve.py` come from Google's PLE samples
+(Apache-2.0).
