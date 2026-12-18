@@ -42,6 +42,7 @@ import time
 from typing import Any
 
 import taskbridge
+import thinkfix
 
 HERE = pathlib.Path(__file__).resolve().parent
 AGY = "/opt/harness/bin/agy"
@@ -171,6 +172,21 @@ def custom_model() -> tuple[str, dict[str, Any]] | None:
       "modelName": f"gemini-api://models/{name}",
       "maxTokens": budget,
   }
+
+
+_THINKFIX: list[str] = []
+
+
+def gemini_base(upstream: str) -> str:
+  """Returns a local base URL that swaps agy's thinking budget for a level.
+
+  A custom model gets agy's dynamic thinking budget, which Gemini 4 models
+  refuse; `thinkfix` forwards every call to `upstream` with `thinkingLevel`
+  set to `EFFORT` instead.
+  """
+  if not _THINKFIX:
+    _THINKFIX.append(thinkfix.start(upstream, EFFORT))
+  return _THINKFIX[0]
 
 
 def model_slug() -> str:
@@ -573,6 +589,8 @@ async def solve(session: taskbridge.Session) -> str:
             "AGY_PID": str(pidfile),
             "AGY_CLI_DISABLE_AUTO_UPDATE": "true",
         })
+        if custom_model() and env.get("GOOGLE_GEMINI_BASE_URL"):
+          env["GOOGLE_GEMINI_BASE_URL"] = gemini_base(env["GOOGLE_GEMINI_BASE_URL"])
         prompt_args, stdin = prompt_input(prompt)
         # the shell writes its pid and then becomes agy, so Watch can signal
         # agy's process group
