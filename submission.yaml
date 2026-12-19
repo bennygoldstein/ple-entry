@@ -13,7 +13,7 @@
 # limitations under the License.
 
 name: agy-rules-clerk
-model_api: google-cloud/gemini-4-neon
+model_api: google-cloud/gemini-3.8-flash
 install: bash {src}/install.sh
 serve: /opt/harness/venv/bin/python {src}/serve.py
 env:
